@@ -1,0 +1,32 @@
+# External reference PDFs (copyrighted / archived elsewhere)
+cellgemma-report.pdf
+Vivek PhD Thesis.pdf
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Secrets & local environment
+.env
+.env.*
+*.key
+*.pem
+
+# LaTeX build intermediates
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini

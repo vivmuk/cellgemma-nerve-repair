@@ -1,0 +1,1404 @@
+{
+  "title": "In Silico CRISPRa/CRISPRi and Pharmacological Virtual Screening of Neurotrophins, Migration Pathways, and Cytokine Cascades in Peripheral Nerve Repair",
+  "repeats_per_condition": 10,
+  "temperature": 0.7,
+  "max_new_tokens": 2048,
+  "decoder_target_depths": {
+    "norman": 12441.0,
+    "rpe1": 12142.0,
+    "k562": 12142.0,
+    "parse": 52998.0,
+    "dong": 2856.0,
+    "tahoe": 1543.0
+  },
+  "gene_modules": {
+    "intrinsic_migration_cytoskeleton": {
+      "label": "Axis 1: Intrinsic Migration & Cytoskeletal Guidance",
+      "description": "Focal adhesion, FN-integrin signaling, actin polymerization, and microtubule growth-cone extension (Mukhatyar et al., Biomaterials 2011; Thesis Ch. 3 & Appendix D).",
+      "genes": [
+        "RAC1",
+        "CDC42",
+        "ACTB",
+        "ACTG1",
+        "ARPC2",
+        "ARPC3",
+        "CFL1",
+        "VIM",
+        "MAP1B",
+        "STMN1",
+        "TUBB3",
+        "PTK2",
+        "PXN",
+        "VCL",
+        "TLN1",
+        "ITGAV",
+        "ITGA5",
+        "ITGB1",
+        "MYH9",
+        "RHOA",
+        "PAK1",
+        "ROCK1",
+        "ROCK2"
+      ]
+    },
+    "collective_migration_ecm_guidance": {
+      "label": "Axis 2: Collective Migration, Chemotaxis & ECM Tunneling (Bands of Bungner)",
+      "description": "Collective Schwann cell cord sorting (EphB2/N-cadherin), chemotactic guidance, and basement membrane/ECM remodeling required to bridge long nerve gaps.",
+      "genes": [
+        "CDH2",
+        "CDH19",
+        "EPHB2",
+        "EFNB2",
+        "CD44",
+        "FN1",
+        "LAMA2",
+        "LAMB1",
+        "LAMC1",
+        "MMP2",
+        "MMP9",
+        "MMP14",
+        "PLAU",
+        "PLAUR",
+        "SERPINE1",
+        "CXCR4",
+        "CXCL12",
+        "SLIT2",
+        "ROBO1",
+        "NRP1",
+        "ITGA6",
+        "POSTN",
+        "TNC"
+      ]
+    },
+    "repair_schwann_neurotrophic": {
+      "label": "Axis 3: Repair Schwann Cell & Neurotrophic Support",
+      "description": "c-Jun repair master transcriptional program, neurotrophin secretion, axonal regeneration support, and Mukhatyar et al. (ABME 2014) Week 3 qRT-PCR repair markers.",
+      "genes": [
+        "JUN",
+        "SOX2",
+        "BDNF",
+        "NGF",
+        "GDNF",
+        "NTF3",
+        "NGFR",
+        "SHH",
+        "OLIG1",
+        "VEGFA",
+        "GAP43",
+        "NRG1",
+        "GFRA1",
+        "STAT3",
+        "ATF3",
+        "ARTN",
+        "NTRK2",
+        "NTRK3"
+      ]
+    },
+    "myelination_maturation": {
+      "label": "Axis 4: Myelination & Functional Cable Maturation",
+      "description": "Late-stage Schwann cell myelination master transcription factors, structural myelin proteins, and lipid biosynthesis governing conduction velocity (Thesis Ch. 4 & Appendix D Week 20).",
+      "genes": [
+        "EGR2",
+        "SOX10",
+        "POU3F1",
+        "MPZ",
+        "MBP",
+        "PMP22",
+        "MAG",
+        "PRX",
+        "PLP1",
+        "MAL",
+        "DRP2",
+        "CNP",
+        "DAG1",
+        "SREBF1",
+        "HMGCR",
+        "NAB1",
+        "NAB2",
+        "S100B"
+      ]
+    },
+    "proliferative_dediff_erbb": {
+      "label": "Proliferative / Non-Myelinating ErbB Axis (Repressed on Aligned Fibers)",
+      "description": "ErbB2/ErbB3 proliferation markers downregulated on aligned fibers in Mukhatyar et al. (ABME 2014) as Schwann cells transition toward myelination.",
+      "genes": [
+        "ERBB2",
+        "ERBB3",
+        "MKI67",
+        "TOP2A",
+        "CCND1",
+        "CDK4",
+        "MYC",
+        "PCNA"
+      ]
+    },
+    "macrophage_phase1_proinflam": {
+      "label": "Axis 5A: Phase-1 Wallerian Pro-Inflammatory & Macrophage Recruitment",
+      "description": "Day 5 pro-inflammatory cytokine & chemokine cascade (Mukhatyar et al., ABME 2014; Mokarram et al., Biomaterials 2012 M1 axis).",
+      "genes": [
+        "CCL2",
+        "CCL3",
+        "CCL4",
+        "CXCL8",
+        "CXCL10",
+        "TNF",
+        "IL1A",
+        "IL1B",
+        "IL6",
+        "NFKBIA",
+        "PTGS2",
+        "ICAM1",
+        "STAT1",
+        "GBP1",
+        "IRF1",
+        "ISG15"
+      ]
+    },
+    "macrophage_phase2_m2_repair": {
+      "label": "Axis 5B: Phase-2 M2 Pro-Repair Macrophage Polarization",
+      "description": "IL-4-driven M2 pro-healing macrophage markers promoting Schwann cell migration and axon regeneration (Mokarram, Mukhatyar, Bellamkonda, Biomaterials 2012).",
+      "genes": [
+        "MRC1",
+        "CD163",
+        "TGFB1",
+        "IL10",
+        "FN1",
+        "SPP1",
+        "TGM2",
+        "STAT6",
+        "CCL18",
+        "CCL22",
+        "PPARG",
+        "MERTK",
+        "MS4A4A",
+        "CD209"
+      ]
+    }
+  },
+  "thesis_qpcr_panel": [
+    "BDNF",
+    "NTF3",
+    "FN1",
+    "LAMA1",
+    "LAMA2",
+    "ERBB2",
+    "ERBB3",
+    "NGFR",
+    "NRG1",
+    "NGF",
+    "IL1B",
+    "TNF",
+    "IL6"
+  ],
+  "n_conditions": 90,
+  "conditions": [
+    {
+      "id": "arm1_crispra_NTF3",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "neurotrophin",
+      "label": "CRISPRa: NTF3",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "NTF3"
+      ],
+      "note": "Neurotrophin-3 (Thesis Appendix D exogenous delivery pick)"
+    },
+    {
+      "id": "arm1_crispra_BDNF",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "neurotrophin",
+      "label": "CRISPRa: BDNF",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "BDNF"
+      ],
+      "note": "Brain-derived neurotrophic factor (Ch. 4 qRT-PCR upregulated ~2x)"
+    },
+    {
+      "id": "arm1_crispra_NGF",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "neurotrophin",
+      "label": "CRISPRa: NGF",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "NGF"
+      ],
+      "note": "Nerve growth factor (Ch. 4 hypothesized TNF/IL1B downstream target)"
+    },
+    {
+      "id": "arm1_crispra_NTF4",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "neurotrophin",
+      "label": "CRISPRa: NTF4",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "NTF4"
+      ],
+      "note": "Neurotrophin-4/5 (TrkB ligand)"
+    },
+    {
+      "id": "arm1_crispra_GDNF",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "trophic_factor",
+      "label": "CRISPRa: GDNF",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "GDNF"
+      ],
+      "note": "Glial cell line-derived neurotrophic factor"
+    },
+    {
+      "id": "arm1_crispra_NRTN",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "trophic_factor",
+      "label": "CRISPRa: NRTN",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "NRTN"
+      ],
+      "note": "Neurturin (GDNF family)"
+    },
+    {
+      "id": "arm1_crispra_ARTN",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "trophic_factor",
+      "label": "CRISPRa: ARTN",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "ARTN"
+      ],
+      "note": "Artemin (GDNF family, sensory/Schwann repair)"
+    },
+    {
+      "id": "arm1_crispra_CNTF",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "trophic_factor",
+      "label": "CRISPRa: CNTF",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "CNTF"
+      ],
+      "note": "Ciliary neurotrophic factor"
+    },
+    {
+      "id": "arm1_crispra_LIF",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "trophic_factor",
+      "label": "CRISPRa: LIF",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "LIF"
+      ],
+      "note": "Leukemia inhibitory factor"
+    },
+    {
+      "id": "arm1_crispra_NRG1",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "trophic_factor",
+      "label": "CRISPRa: NRG1",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "NRG1"
+      ],
+      "note": "Neuregulin-1 (Ch. 4 qRT-PCR; canonical Schwann cell ErbB2/3 ligand)"
+    },
+    {
+      "id": "arm1_crispra_FGF2",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "trophic_factor",
+      "label": "CRISPRa: FGF2",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "FGF2"
+      ],
+      "note": "Basic fibroblast growth factor (used in Schwann cell expansion)"
+    },
+    {
+      "id": "arm1_crispra_VEGFA",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "trophic_factor",
+      "label": "CRISPRa: VEGFA",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "VEGFA"
+      ],
+      "note": "Vascular endothelial growth factor A (angiogenic nerve bridge cue)"
+    },
+    {
+      "id": "arm1_crispra_IGF1",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "trophic_factor",
+      "label": "CRISPRa: IGF1",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "IGF1"
+      ],
+      "note": "Insulin-like growth factor 1"
+    },
+    {
+      "id": "arm1_crispra_HGF",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "trophic_factor",
+      "label": "CRISPRa: HGF",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "HGF"
+      ],
+      "note": "Hepatocyte growth factor (Schwann cell migration/repair)"
+    },
+    {
+      "id": "arm1_crispra_TGFB1",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "trophic_factor",
+      "label": "CRISPRa: TGFB1",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "TGFB1"
+      ],
+      "note": "Transforming growth factor beta-1 (Schwann migration & sorting)"
+    },
+    {
+      "id": "arm1_crispra_JUN",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "master_regulator",
+      "label": "CRISPRa: JUN",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "JUN"
+      ],
+      "note": "c-Jun (canonical master TF of repair Schwann cell phenotype)"
+    },
+    {
+      "id": "arm1_crispra_SOX2",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "master_regulator",
+      "label": "CRISPRa: SOX2",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "SOX2"
+      ],
+      "note": "SOX2 (EphB2-dependent collective Schwann cell migration sorting TF)"
+    },
+    {
+      "id": "arm1_crispra_STAT3",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "master_regulator",
+      "label": "CRISPRa: STAT3",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "STAT3"
+      ],
+      "note": "STAT3 (long-term survival & repair Schwann cell maintenance TF)"
+    },
+    {
+      "id": "arm1_crispra_EGR2",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "master_regulator",
+      "label": "CRISPRa: EGR2",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "EGR2"
+      ],
+      "note": "EGR2/Krox20 (canonical master TF of Schwann cell myelination)"
+    },
+    {
+      "id": "arm1_crispra_SOX10",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "master_regulator",
+      "label": "CRISPRa: SOX10",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "SOX10"
+      ],
+      "note": "SOX10 (lineage master regulator of Schwann cell myelination)"
+    },
+    {
+      "id": "arm1_crispra_EPHB2",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "migration_driver",
+      "label": "CRISPRa: EPHB2",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "EPHB2"
+      ],
+      "note": "EphB2 receptor (drives collective Schwann cell cord formation via N-cadherin)"
+    },
+    {
+      "id": "arm1_crispra_CDH2",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "migration_driver",
+      "label": "CRISPRa: CDH2",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "CDH2"
+      ],
+      "note": "N-cadherin (mediates collective Schwann cell migration & Bands of Bungner)"
+    },
+    {
+      "id": "arm1_crispra_ALB",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "negative_control",
+      "label": "CRISPRa: ALB",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "ALB"
+      ],
+      "note": "Albumin (hepatocyte negative control)"
+    },
+    {
+      "id": "arm1_crispra_HBB",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "negative_control",
+      "label": "CRISPRa: HBB",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "HBB"
+      ],
+      "note": "Hemoglobin beta (erythroid negative control)"
+    },
+    {
+      "id": "arm1_crispra_MYOD1",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "negative_control",
+      "label": "CRISPRa: MYOD1",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "MYOD1"
+      ],
+      "note": "MyoD1 (skeletal muscle lineage negative control)"
+    },
+    {
+      "id": "arm1_crispra_NTF3_BDNF",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "combo_neurotrophin",
+      "label": "CRISPRa: NTF3 + BDNF",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "NTF3",
+        "BDNF"
+      ],
+      "note": "Dual neurotrophin: NT-3 (migration) + BDNF (myelination) - Thesis Appendix D p.155 hypothesis"
+    },
+    {
+      "id": "arm1_crispra_NTF3_GDNF",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "combo_neurotrophin",
+      "label": "CRISPRa: NTF3 + GDNF",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "NTF3",
+        "GDNF"
+      ],
+      "note": "Dual trophic: NT-3 + GDNF"
+    },
+    {
+      "id": "arm1_crispra_NTF3_NRG1",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "combo_neurotrophin",
+      "label": "CRISPRa: NTF3 + NRG1",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "NTF3",
+        "NRG1"
+      ],
+      "note": "Dual trophic: NT-3 + Neuregulin-1"
+    },
+    {
+      "id": "arm1_crispra_NTF3_EGR2",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "combo_novel_pareto",
+      "label": "CRISPRa: NTF3 + EGR2",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "NTF3",
+        "EGR2"
+      ],
+      "note": "Novel migration+myelination pair: NT-3 + Krox20/EGR2"
+    },
+    {
+      "id": "arm1_crispra_NTF3_SOX10",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "combo_novel_pareto",
+      "label": "CRISPRa: NTF3 + SOX10",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "NTF3",
+        "SOX10"
+      ],
+      "note": "Novel migration+myelination pair: NT-3 + SOX10"
+    },
+    {
+      "id": "arm1_crispra_NTF3_JUN",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "combo_novel_pareto",
+      "label": "CRISPRa: NTF3 + JUN",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "NTF3",
+        "JUN"
+      ],
+      "note": "Novel migration+repair pair: NT-3 + c-Jun"
+    },
+    {
+      "id": "arm1_crispra_NTF3_EPHB2",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "combo_novel_migration",
+      "label": "CRISPRa: NTF3 + EPHB2",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "NTF3",
+        "EPHB2"
+      ],
+      "note": "Novel dual migration pair: NT-3 + EphB2 collective cord sorting"
+    },
+    {
+      "id": "arm1_crispra_BDNF_GDNF",
+      "arm": "arm1_crispra_screen",
+      "subgroup": "combo_neurotrophin",
+      "label": "CRISPRa: BDNF + GDNF",
+      "dataset": "norman",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "activation",
+      "genes": [
+        "BDNF",
+        "GDNF"
+      ],
+      "note": "Dual neurotrophin comparator: BDNF + GDNF"
+    },
+    {
+      "id": "arm2_crispri_NTRK3",
+      "arm": "arm2_crispri_dissection",
+      "subgroup": "neurotrophin_receptor",
+      "label": "CRISPRi: NTRK3",
+      "dataset": "rpe1",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "knockdown",
+      "genes": [
+        "NTRK3"
+      ],
+      "note": "TrkC (primary NT-3 high-affinity receptor - Thesis Ch. 5 p.134)"
+    },
+    {
+      "id": "arm2_crispri_NTRK2",
+      "arm": "arm2_crispri_dissection",
+      "subgroup": "neurotrophin_receptor",
+      "label": "CRISPRi: NTRK2",
+      "dataset": "rpe1",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "knockdown",
+      "genes": [
+        "NTRK2"
+      ],
+      "note": "TrkB (BDNF/NT-4 receptor)"
+    },
+    {
+      "id": "arm2_crispri_NTRK1",
+      "arm": "arm2_crispri_dissection",
+      "subgroup": "neurotrophin_receptor",
+      "label": "CRISPRi: NTRK1",
+      "dataset": "rpe1",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "knockdown",
+      "genes": [
+        "NTRK1"
+      ],
+      "note": "TrkA (NGF receptor)"
+    },
+    {
+      "id": "arm2_crispri_NGFR",
+      "arm": "arm2_crispri_dissection",
+      "subgroup": "neurotrophin_receptor",
+      "label": "CRISPRi: NGFR",
+      "dataset": "rpe1",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "knockdown",
+      "genes": [
+        "NGFR"
+      ],
+      "note": "p75NTR (upregulated >4x on aligned fibers in Ch. 4 qRT-PCR)"
+    },
+    {
+      "id": "arm2_crispri_GFRA1",
+      "arm": "arm2_crispri_dissection",
+      "subgroup": "neurotrophin_receptor",
+      "label": "CRISPRi: GFRA1",
+      "dataset": "rpe1",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "knockdown",
+      "genes": [
+        "GFRA1"
+      ],
+      "note": "GDNF receptor alpha-1"
+    },
+    {
+      "id": "arm2_crispri_ERBB2",
+      "arm": "arm2_crispri_dissection",
+      "subgroup": "erbb_receptor",
+      "label": "CRISPRi: ERBB2",
+      "dataset": "rpe1",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "knockdown",
+      "genes": [
+        "ERBB2"
+      ],
+      "note": "ErbB2 (downregulated on aligned fibers in Ch. 4 qRT-PCR - myelination switch)"
+    },
+    {
+      "id": "arm2_crispri_ERBB3",
+      "arm": "arm2_crispri_dissection",
+      "subgroup": "erbb_receptor",
+      "label": "CRISPRi: ERBB3",
+      "dataset": "rpe1",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "knockdown",
+      "genes": [
+        "ERBB3"
+      ],
+      "note": "ErbB3 (downregulated on aligned fibers in Ch. 4 qRT-PCR - myelination switch)"
+    },
+    {
+      "id": "arm2_crispri_FN1",
+      "arm": "arm2_crispri_dissection",
+      "subgroup": "fn_integrin_axis",
+      "label": "CRISPRi: FN1",
+      "dataset": "rpe1",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "knockdown",
+      "genes": [
+        "FN1"
+      ],
+      "note": "Fibronectin (Ch. 3 Biomaterials 2011 serum FN depletion analog)"
+    },
+    {
+      "id": "arm2_crispri_ITGAV",
+      "arm": "arm2_crispri_dissection",
+      "subgroup": "fn_integrin_axis",
+      "label": "CRISPRi: ITGAV",
+      "dataset": "rpe1",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "knockdown",
+      "genes": [
+        "ITGAV"
+      ],
+      "note": "Integrin alpha-v (Ch. 3 p.66 hypothesized Schwann FN migration receptor)"
+    },
+    {
+      "id": "arm2_crispri_ITGA5",
+      "arm": "arm2_crispri_dissection",
+      "subgroup": "fn_integrin_axis",
+      "label": "CRISPRi: ITGA5",
+      "dataset": "rpe1",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "knockdown",
+      "genes": [
+        "ITGA5"
+      ],
+      "note": "Integrin alpha-5 (canonical alpha5-beta1 FN receptor comparator)"
+    },
+    {
+      "id": "arm2_crispri_ITGB1",
+      "arm": "arm2_crispri_dissection",
+      "subgroup": "fn_integrin_axis",
+      "label": "CRISPRi: ITGB1",
+      "dataset": "rpe1",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "knockdown",
+      "genes": [
+        "ITGB1"
+      ],
+      "note": "Integrin beta-1 (shared FN/laminin/radial sorting integrin subunit)"
+    },
+    {
+      "id": "arm2_crispri_ITGA6",
+      "arm": "arm2_crispri_dissection",
+      "subgroup": "laminin_integrin",
+      "label": "CRISPRi: ITGA6",
+      "dataset": "rpe1",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "knockdown",
+      "genes": [
+        "ITGA6"
+      ],
+      "note": "Integrin alpha-6 (laminin-binding non-FN comparator)"
+    },
+    {
+      "id": "arm2_crispri_PTK2",
+      "arm": "arm2_crispri_dissection",
+      "subgroup": "fn_integrin_axis",
+      "label": "CRISPRi: PTK2",
+      "dataset": "rpe1",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "knockdown",
+      "genes": [
+        "PTK2"
+      ],
+      "note": "Focal adhesion kinase FAK (downstream FN-integrin mechanotransduction)"
+    },
+    {
+      "id": "arm2_crispri_EPHB2",
+      "arm": "arm2_crispri_dissection",
+      "subgroup": "collective_migration_kd",
+      "label": "CRISPRi: EPHB2",
+      "dataset": "rpe1",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "knockdown",
+      "genes": [
+        "EPHB2"
+      ],
+      "note": "EphB2 knockdown (tests collective Schwann cord sorting dependency)"
+    },
+    {
+      "id": "arm2_crispri_RAC1",
+      "arm": "arm2_crispri_dissection",
+      "subgroup": "cytoskeleton_kd",
+      "label": "CRISPRi: RAC1",
+      "dataset": "rpe1",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "knockdown",
+      "genes": [
+        "RAC1"
+      ],
+      "note": "RAC1 knockdown (tests actin-driven migration & radial sorting dependency)"
+    },
+    {
+      "id": "arm2_crispri_ALB",
+      "arm": "arm2_crispri_dissection",
+      "subgroup": "negative_control",
+      "label": "CRISPRi: ALB",
+      "dataset": "rpe1",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "knockdown",
+      "genes": [
+        "ALB"
+      ],
+      "note": "Albumin negative control KD"
+    },
+    {
+      "id": "arm2_crispri_HBB",
+      "arm": "arm2_crispri_dissection",
+      "subgroup": "negative_control",
+      "label": "CRISPRi: HBB",
+      "dataset": "rpe1",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "knockdown",
+      "genes": [
+        "HBB"
+      ],
+      "note": "Hemoglobin beta negative control KD"
+    },
+    {
+      "id": "arm3_mac_cyto_TNF",
+      "arm": "arm3_cytokine_macrophage",
+      "subgroup": "aligned_fiber_d5",
+      "label": "Macrophage + TNF",
+      "dataset": "parse",
+      "baseline": "macrophages",
+      "perturbation_kind": "cytokine",
+      "genes": [
+        "TNF"
+      ],
+      "note": "TNF-alpha (elevated across all segments on aligned fibers, ABME 2014)"
+    },
+    {
+      "id": "arm3_mac_cyto_IL1A",
+      "arm": "arm3_cytokine_macrophage",
+      "subgroup": "aligned_fiber_d5",
+      "label": "Macrophage + IL1A",
+      "dataset": "parse",
+      "baseline": "macrophages",
+      "perturbation_kind": "cytokine",
+      "genes": [
+        "IL1A"
+      ],
+      "note": "IL-1alpha (elevated proximal & distal on aligned fibers, ABME 2014)"
+    },
+    {
+      "id": "arm3_mac_cyto_IL1B",
+      "arm": "arm3_cytokine_macrophage",
+      "subgroup": "aligned_fiber_d5",
+      "label": "Macrophage + IL1B",
+      "dataset": "parse",
+      "baseline": "macrophages",
+      "perturbation_kind": "cytokine",
+      "genes": [
+        "IL1B"
+      ],
+      "note": "IL-1beta (present throughout conduit, hypothesized autocrine TNF target)"
+    },
+    {
+      "id": "arm3_mac_cyto_IL6",
+      "arm": "arm3_cytokine_macrophage",
+      "subgroup": "aligned_fiber_d5",
+      "label": "Macrophage + IL6",
+      "dataset": "parse",
+      "baseline": "macrophages",
+      "perturbation_kind": "cytokine",
+      "genes": [
+        "IL6"
+      ],
+      "note": "IL-6 (elevated distal on aligned fibers, ABME 2014)"
+    },
+    {
+      "id": "arm3_mac_cyto_TNF_IL1A_IL6",
+      "arm": "arm3_cytokine_macrophage",
+      "subgroup": "aligned_fiber_cocktail",
+      "label": "Macrophage + TNF+IL1A+IL6",
+      "dataset": "parse",
+      "baseline": "macrophages",
+      "perturbation_kind": "cytokine",
+      "genes": [
+        "TNF",
+        "IL1A",
+        "IL6"
+      ],
+      "note": "Aligned-fiber Day 5 elevated cytokine triad (ABME 2014)"
+    },
+    {
+      "id": "arm3_mac_cyto_IL4",
+      "arm": "arm3_cytokine_macrophage",
+      "subgroup": "m2_repair_mokarram",
+      "label": "Macrophage + IL4",
+      "dataset": "parse",
+      "baseline": "macrophages",
+      "perturbation_kind": "cytokine",
+      "genes": [
+        "IL4"
+      ],
+      "note": "IL-4 M2 pro-repair macrophage cue (Mokarram, Mukhatyar, Biomaterials 2012)"
+    },
+    {
+      "id": "arm3_mac_cyto_IFNG",
+      "arm": "arm3_cytokine_macrophage",
+      "subgroup": "m1_proinflam_mokarram",
+      "label": "Macrophage + IFNG",
+      "dataset": "parse",
+      "baseline": "macrophages",
+      "perturbation_kind": "cytokine",
+      "genes": [
+        "IFNG"
+      ],
+      "note": "IFN-gamma M1 macrophage cue (Mokarram, Mukhatyar, Biomaterials 2012)"
+    },
+    {
+      "id": "arm3_mac_cyto_IL10",
+      "arm": "arm3_cytokine_macrophage",
+      "subgroup": "phase2_resolution",
+      "label": "Macrophage + IL10",
+      "dataset": "parse",
+      "baseline": "macrophages",
+      "perturbation_kind": "cytokine",
+      "genes": [
+        "IL10"
+      ],
+      "note": "IL-10 Phase-2 anti-inflammatory control (undetected at Day 5)"
+    },
+    {
+      "id": "arm3_mac_cyto_IL2",
+      "arm": "arm3_cytokine_macrophage",
+      "subgroup": "negative_control",
+      "label": "Macrophage + IL2",
+      "dataset": "parse",
+      "baseline": "macrophages",
+      "perturbation_kind": "cytokine",
+      "genes": [
+        "IL2"
+      ],
+      "note": "IL-2 undetected control from Day 5 cytokine array"
+    },
+    {
+      "id": "arm3_sc_cyto_TNF",
+      "arm": "arm3_cytokine_schwann",
+      "subgroup": "aligned_fiber_d5",
+      "label": "Schwann + TNF",
+      "dataset": "parse",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "cytokine",
+      "genes": [
+        "TNF"
+      ],
+      "note": "Schwann cell + TNF-alpha (tests autocrine IL1B/NGF/NGFR hypothesis, ABME 2014)"
+    },
+    {
+      "id": "arm3_sc_cyto_IL1A",
+      "arm": "arm3_cytokine_schwann",
+      "subgroup": "aligned_fiber_d5",
+      "label": "Schwann + IL1A",
+      "dataset": "parse",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "cytokine",
+      "genes": [
+        "IL1A"
+      ],
+      "note": "Schwann cell + IL-1alpha"
+    },
+    {
+      "id": "arm3_sc_cyto_IL1B",
+      "arm": "arm3_cytokine_schwann",
+      "subgroup": "aligned_fiber_d5",
+      "label": "Schwann + IL1B",
+      "dataset": "parse",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "cytokine",
+      "genes": [
+        "IL1B"
+      ],
+      "note": "Schwann cell + IL-1beta"
+    },
+    {
+      "id": "arm3_sc_cyto_IL6",
+      "arm": "arm3_cytokine_schwann",
+      "subgroup": "aligned_fiber_d5",
+      "label": "Schwann + IL6",
+      "dataset": "parse",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "cytokine",
+      "genes": [
+        "IL6"
+      ],
+      "note": "Schwann cell + IL-6"
+    },
+    {
+      "id": "arm3_sc_cyto_TNF_IL1A_IL6",
+      "arm": "arm3_cytokine_schwann",
+      "subgroup": "aligned_fiber_cocktail",
+      "label": "Schwann + TNF+IL1A+IL6",
+      "dataset": "parse",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "cytokine",
+      "genes": [
+        "TNF",
+        "IL1A",
+        "IL6"
+      ],
+      "note": "Schwann cell + Aligned-fiber Day 5 cytokine triad"
+    },
+    {
+      "id": "arm4_drug_78_dihydroxyflavone",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "Trk_mimetic",
+      "label": "Drug: 7,8-Dihydroxyflavone (1.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "7,8-Dihydroxyflavone",
+      "smiles": "C1=CC=C(C=C1)C2=CC(=O)C3=C(O2)C(=C(C=C3)O)O",
+      "concentration": "1.0 uM",
+      "cid": 1880,
+      "note": "Selective TrkB receptor agonist (BDNF mimetic)"
+    },
+    {
+      "id": "arm4_drug_lm22a_4",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "Trk_mimetic",
+      "label": "Drug: LM22A-4 (1.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "LM22A-4",
+      "smiles": "C1=C(C=C(C=C1C(=O)NCCO)C(=O)NCCO)C(=O)NCCO",
+      "concentration": "1.0 uM",
+      "cid": 2054170,
+      "note": "Non-peptide TrkB partial agonist"
+    },
+    {
+      "id": "arm4_drug_lm22b_10",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "Trk_mimetic",
+      "label": "Drug: LM22B-10 (1.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "LM22B-10",
+      "smiles": "C1=CC(=CC=C1C(C2=CC=C(C=C2)N(CCO)CCO)C3=CC=C(C=C3)Cl)N(CCO)CCO",
+      "concentration": "1.0 uM",
+      "cid": 542158,
+      "note": "Dual TrkB/TrkC activator (BDNF/NT-3 mimetic)"
+    },
+    {
+      "id": "arm4_drug_forskolin",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "cAMP_myelination",
+      "label": "Drug: Forskolin (10.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Forskolin",
+      "smiles": "CC(=O)OC1C(C2C(CCC(C2(C3(C1(OC(CC3=O)(C)C=C)C)O)C)O)(C)C)O",
+      "concentration": "10.0 uM",
+      "cid": 47936,
+      "note": "Adenylyl cyclase activator elevating intracellular cAMP"
+    },
+    {
+      "id": "arm4_drug_rolipram",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "cAMP_myelination",
+      "label": "Drug: Rolipram (1.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Rolipram",
+      "smiles": "COC1=C(C=C(C=C1)C2CC(=O)NC2)OC3CCCC3",
+      "concentration": "1.0 uM",
+      "cid": 5092,
+      "note": "Selective PDE4 inhibitor elevating cAMP"
+    },
+    {
+      "id": "arm4_drug_roflumilast",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "cAMP_myelination",
+      "label": "Drug: Roflumilast (1.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Roflumilast",
+      "smiles": "C1CC1COC2=C(C=CC(=C2)C(=O)NC3=C(C=NC=C3Cl)Cl)OC(F)F",
+      "concentration": "1.0 uM",
+      "cid": 449193,
+      "note": "FDA-approved PDE4 inhibitor elevating cAMP"
+    },
+    {
+      "id": "arm4_drug_clemastine",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "remyelination",
+      "label": "Drug: Clemastine (1.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Clemastine",
+      "smiles": "CC(C1=CC=CC=C1)(C2=CC=C(C=C2)Cl)OCCC3CCCN3C",
+      "concentration": "1.0 uM",
+      "cid": 26987,
+      "note": "Muscarinic M1/histamine H1 antagonist promoting remyelination"
+    },
+    {
+      "id": "arm4_drug_miconazole",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "remyelination",
+      "label": "Drug: Miconazole (1.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Miconazole",
+      "smiles": "C1=CC(=C(C=C1Cl)Cl)COC(CN2C=CN=C2)C3=C(C=C(C=C3)Cl)Cl",
+      "concentration": "1.0 uM",
+      "cid": 4189,
+      "note": "Azole remyelination modulator via MAPK/ERK signaling"
+    },
+    {
+      "id": "arm4_drug_clobetasol",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "remyelination",
+      "label": "Drug: Clobetasol (1.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Clobetasol",
+      "smiles": "CC1CC2C3CCC4=CC(=O)C=CC4(C3(C(CC2(C1(C(=O)CCl)O)C)O)F)C",
+      "concentration": "1.0 uM",
+      "cid": 5311051,
+      "note": "Glucocorticoid and Smoothened agonist promoting myelination"
+    },
+    {
+      "id": "arm4_drug_fasudil",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "migration_ROCK",
+      "label": "Drug: Fasudil (10.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Fasudil",
+      "smiles": "C1CNCCN(C1)S(=O)(=O)C2=CC=CC3=C2C=CN=C3",
+      "concentration": "10.0 uM",
+      "cid": 3547,
+      "note": "Clinically approved Rho-associated kinase (ROCK) inhibitor"
+    },
+    {
+      "id": "arm4_drug_y_27632",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "migration_ROCK",
+      "label": "Drug: Y-27632 (10.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Y-27632",
+      "smiles": "CC(C1CCC(CC1)C(=O)NC2=CC=NC=C2)N",
+      "concentration": "10.0 uM",
+      "cid": 448042,
+      "note": "Selective ROCK1/ROCK2 inhibitor promoting neurite and glial migration"
+    },
+    {
+      "id": "arm4_drug_chir_99021",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "migration_GSK3",
+      "label": "Drug: CHIR-99021 (3.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "CHIR-99021",
+      "smiles": "CC1=CN=C(N1)C2=CN=C(N=C2C3=C(C=C(C=C3)Cl)Cl)NCCNC4=NC=C(C=C4)C#N",
+      "concentration": "3.0 uM",
+      "cid": 9956119,
+      "note": "Potent selective GSK3-beta inhibitor modulating cytoskeleton and Wnt signaling"
+    },
+    {
+      "id": "arm4_drug_tideglusib",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "migration_GSK3",
+      "label": "Drug: Tideglusib (5.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Tideglusib",
+      "smiles": "C1=CC=C(C=C1)CN2C(=O)N(SC2=O)C3=CC=CC4=CC=CC=C43",
+      "concentration": "5.0 uM",
+      "cid": 11313622,
+      "note": "Non-ATP-competitive GSK3-beta inhibitor"
+    },
+    {
+      "id": "arm4_drug_tacrolimus",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "neuroregeneration",
+      "label": "Drug: Tacrolimus (0.1 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Tacrolimus",
+      "smiles": "CC1CC(C2C(CC(C(O2)(C(=O)C(=O)N3CCCCC3C(=O)OC(C(C(CC(=O)C(C=C(C1)C)CC=C)O)C)C(=CC4CCC(C(C4)OC)O)C)O)C)OC)OC",
+      "concentration": "0.1 uM",
+      "cid": 445643,
+      "note": "FKBP52-binding immunophilin ligand accelerating peripheral nerve regeneration"
+    },
+    {
+      "id": "arm4_drug_fingolimod",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "neuroregeneration",
+      "label": "Drug: Fingolimod (1.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Fingolimod",
+      "smiles": "CCCCCCCCC1=CC=C(C=C1)CCC(CO)(CO)N",
+      "concentration": "1.0 uM",
+      "cid": 107970,
+      "note": "Sphingosine-1-phosphate receptor modulator promoting repair Schwann cells"
+    },
+    {
+      "id": "arm4_drug_rapamycin",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "mTOR_myelination",
+      "label": "Drug: Rapamycin (0.1 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Rapamycin",
+      "smiles": "CC1CCC2CC(C(=CC=CC=CC(CC(C(=O)C(C(C(=CC(C(=O)CC(OC(=O)C3CCCCN3C(=O)C(=O)C1(O2)O)C(C)CC4CCC(C(C4)OC)O)C)C)O)OC)C)C)C)OC",
+      "concentration": "0.1 uM",
+      "cid": 5284616,
+      "note": "mTORC1 inhibitor regulating Schwann cell myelination and repair"
+    },
+    {
+      "id": "arm4_drug_metformin",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "metabolic_repair",
+      "label": "Drug: Metformin (10.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Metformin",
+      "smiles": "CN(C)C(=N)N=C(N)N",
+      "concentration": "10.0 uM",
+      "cid": 4091,
+      "note": "AMPK activator rejuvenating glial remyelination capacity"
+    },
+    {
+      "id": "arm4_drug_valproic_acid",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "epigenetic_HDAC",
+      "label": "Drug: Valproic acid (10.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Valproic acid",
+      "smiles": "CCCC(CCC)C(=O)O",
+      "concentration": "10.0 uM",
+      "cid": 3121,
+      "note": "HDAC inhibitor modulating Schwann cell plasticity and nerve repair"
+    },
+    {
+      "id": "arm4_drug_vorinostat",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "epigenetic_HDAC",
+      "label": "Drug: Vorinostat (1.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Vorinostat",
+      "smiles": "C1=CC=C(C=C1)NC(=O)CCCCCCC(=O)NO",
+      "concentration": "1.0 uM",
+      "cid": 5311,
+      "note": "Pan-HDAC inhibitor regulating chromatin accessibility and myelination"
+    },
+    {
+      "id": "arm4_drug_dexamethasone",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "glucocorticoid",
+      "label": "Drug: Dexamethasone (1.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Dexamethasone",
+      "smiles": "CC1CC2C3CCC4=CC(=O)C=CC4(C3(C(CC2(C1(C(=O)CO)O)C)O)F)C",
+      "concentration": "1.0 uM",
+      "cid": 5743,
+      "note": "Glucocorticoid receptor agonist modulating inflammation and myelination"
+    },
+    {
+      "id": "arm4_drug_cilengitide",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "integrin_FAK_block",
+      "label": "Drug: Cilengitide (5.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Cilengitide",
+      "smiles": "CC(C)C1C(=O)NC(C(=O)NCC(=O)NC(C(=O)NC(C(=O)N1C)CC2=CC=CC=C2)CC(=O)O)CCCN=C(N)N",
+      "concentration": "5.0 uM",
+      "cid": 176873,
+      "note": "Cyclic RGD pentapeptide antagonist of alpha-v-beta-3/5 integrins"
+    },
+    {
+      "id": "arm4_drug_defactinib",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "integrin_FAK_block",
+      "label": "Drug: Defactinib (1.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Defactinib",
+      "smiles": "CNC(=O)C1=CC=C(C=C1)NC2=NC=C(C(=N2)NCC3=NC=CN=C3N(C)S(=O)(=O)C)C(F)(F)F",
+      "concentration": "1.0 uM",
+      "cid": 25117126,
+      "note": "Selective focal adhesion kinase (PTK2/FAK) inhibitor"
+    },
+    {
+      "id": "arm4_drug_lapatinib",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "ERBB_MAPK_block",
+      "label": "Drug: Lapatinib (1.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Lapatinib",
+      "smiles": "CS(=O)(=O)CCNCC1=CC=C(O1)C2=CC3=C(C=C2)N=CN=C3NC4=CC(=C(C=C4)OCC5=CC(=CC=C5)F)Cl",
+      "concentration": "1.0 uM",
+      "cid": 208908,
+      "note": "Dual ERBB2/EGFR tyrosine kinase inhibitor"
+    },
+    {
+      "id": "arm4_drug_trametinib",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "ERBB_MAPK_block",
+      "label": "Drug: Trametinib (0.1 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Trametinib",
+      "smiles": "CC1=C2C(=C(N(C1=O)C)NC3=C(C=C(C=C3)I)F)C(=O)N(C(=O)N2C4=CC=CC(=C4)NC(=O)C)C5CC5",
+      "concentration": "0.1 uM",
+      "cid": 11707110,
+      "note": "Selective MEK1/2 inhibitor modulating ERK-driven Schwann cell dedifferentiation"
+    },
+    {
+      "id": "arm4_drug_acetaminophen",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "negative_control",
+      "label": "Drug: Acetaminophen (10.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Acetaminophen",
+      "smiles": "CC(=O)NC1=CC=C(C=C1)O",
+      "concentration": "10.0 uM",
+      "cid": 1983,
+      "note": "Non-neurotrophic analgesic negative control"
+    },
+    {
+      "id": "arm4_drug_amoxicillin",
+      "arm": "arm4_small_molecule_screen",
+      "subgroup": "negative_control",
+      "label": "Drug: Amoxicillin (10.0 uM)",
+      "dataset": "tahoe",
+      "baseline": "schwann_cells",
+      "perturbation_kind": "drug",
+      "drug_name": "Amoxicillin",
+      "smiles": "CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=C(C=C3)O)N)C(=O)O)C",
+      "concentration": "10.0 uM",
+      "cid": 33613,
+      "note": "Beta-lactam antibiotic negative control"
+    }
+  ]
+}

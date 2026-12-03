@@ -1,0 +1,22 @@
+[
+  {
+    "tag": "astra_pro_round2",
+    "model": "openai-gpt-62-astra-pro",
+    "finish": "stop",
+    "in_tok": 143419,
+    "out_tok": 8976,
+    "est_usd": 1.506,
+    "chars": 18510,
+    "file": "paper_orchestra_bundle\\peer_reviews\\astra_pro_round2_review.md"
+  },
+  {
+    "tag": "grok_4_7_round2",
+    "model": "grok-4-7",
+    "finish": "stop",
+    "in_tok": 45296,
+    "out_tok": 27889,
+    "est_usd": 0.419,
+    "chars": 11790,
+    "file": "paper_orchestra_bundle\\peer_reviews\\grok_4_7_round2_review.md"
+  }
+]

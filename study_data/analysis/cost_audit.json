@@ -1,0 +1,123 @@
+{
+  "modal_pricing_rates": {
+    "L40S_per_hour_usd": 1.99,
+    "CPU_per_core_hour_usd": 0.0473,
+    "Memory_per_GiB_hour_usd": 0.008,
+    "Volumes_per_GiB_month_usd": 0.09,
+    "Network_Egress_per_GiB_usd": 0.04
+  },
+  "modal_billing_summary_this_month": {
+    "metered_total_usd": 4.74,
+    "ephemeral_apps_usd": 4.3542,
+    "volumes_metered_usd": 0.09,
+    "credits_and_free_allowances_usd": -4.74,
+    "actual_out_of_pocket_billed_usd": 0.0
+  },
+  "modal_cost_by_phase_usd": {
+    "setup_smoke": 0.2162,
+    "diagnostic": 0.4339,
+    "main_study": 3.6972,
+    "latex_compile": 0.0069
+  },
+  "modal_cost_by_resource_usd": {
+    "L40S": 4.1983,
+    "Network Egress": 0.0216,
+    "Memory": 0.0278,
+    "CPU": 0.1064
+  },
+  "main_900_cell_study": {
+    "app_id": "ap-HhNDbJ3vuT6COdqGYGNfdn",
+    "hardware": "10x parallel NVIDIA L40S (48 GB VRAM)",
+    "conditions": 90,
+    "repeats_per_condition": 10,
+    "total_virtual_single_cells": 900,
+    "genes_predicted_per_cell": 19881,
+    "total_gene_expression_predictions": 17892900,
+    "wall_clock_sec": 654.3,
+    "wall_clock_min": 10.9,
+    "pure_inference_gpu_sec": 5848.1,
+    "pure_inference_gpu_hr": 1.6245,
+    "billed_gpu_sec": 6504.8,
+    "billed_gpu_hr": 1.8069,
+    "effective_gpu_utilization_pct": 89.9,
+    "parallel_speedup_x": 9.94,
+    "total_cost_usd": 3.6972,
+    "l40s_gpu_cost_usd": 3.5957,
+    "cpu_memory_egress_overhead_usd": 0.1015,
+    "cost_per_condition_usd": 0.0411,
+    "cost_per_virtual_cell_usd": 0.00411,
+    "pure_inference_only_cost_usd": 3.2327,
+    "by_arm": {
+      "arm1_crispra_screen": {
+        "conditions": 33,
+        "virtual_cells": 330,
+        "pure_inference_sec": 2125.5,
+        "allocated_modal_cost_usd": 1.3438,
+        "cost_per_condition_usd": 0.0407,
+        "cost_per_cell_usd": 0.00407
+      },
+      "arm2_crispri_dissection": {
+        "conditions": 17,
+        "virtual_cells": 170,
+        "pure_inference_sec": 1082.4,
+        "allocated_modal_cost_usd": 0.6843,
+        "cost_per_condition_usd": 0.0403,
+        "cost_per_cell_usd": 0.00403
+      },
+      "arm3_cytokine_macrophage": {
+        "conditions": 9,
+        "virtual_cells": 90,
+        "pure_inference_sec": 610.2,
+        "allocated_modal_cost_usd": 0.3858,
+        "cost_per_condition_usd": 0.0429,
+        "cost_per_cell_usd": 0.00429
+      },
+      "arm3_cytokine_schwann": {
+        "conditions": 5,
+        "virtual_cells": 50,
+        "pure_inference_sec": 327.0,
+        "allocated_modal_cost_usd": 0.2067,
+        "cost_per_condition_usd": 0.0413,
+        "cost_per_cell_usd": 0.00413
+      },
+      "arm4_small_molecule_screen": {
+        "conditions": 26,
+        "virtual_cells": 260,
+        "pure_inference_sec": 1703.0,
+        "allocated_modal_cost_usd": 1.0766,
+        "cost_per_condition_usd": 0.0414,
+        "cost_per_cell_usd": 0.00414
+      }
+    }
+  },
+  "venice_api_graphics": {
+    "figure_dimensions_after_edit": {
+      "fig1_methodology_workflow.png": {
+        "width": 1376,
+        "height": 768
+      },
+      "fig2_cellular_mechanisms.png": {
+        "width": 1376,
+        "height": 768
+      },
+      "fig6_sequential_conduit_design.png": {
+        "width": 1376,
+        "height": 768
+      }
+    },
+    "generation_calls": "3 x nano-banana-pro @ 2K ($0.23 each)",
+    "generation_cost_usd": 0.69,
+    "edit_calls": "3 x nano-banana-pro-edit ($0.18 each)",
+    "edit_cost_usd": 0.54,
+    "total_venice_cost_usd": 1.23,
+    "note": "Exact unit rates queried live from GET /api/v1/models?type=all (API key is INFERENCE-scoped, so per-request ledger requires an ADMIN key)."
+  },
+  "end_to_end_total": {
+    "modal_all_runs_metered_usd": 4.44,
+    "modal_main_study_only_usd": 3.7,
+    "venice_schematics_usd": 1.23,
+    "pubmed_enrichr_hpa_pubchem_usd": 0.0,
+    "grand_total_metered_all_in_usd": 5.67,
+    "grand_total_production_study_plus_figures_usd": 4.93
+  }
+}

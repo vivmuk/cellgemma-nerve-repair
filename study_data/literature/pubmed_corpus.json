@@ -1,0 +1,677 @@
+[
+  {
+    "pmid": "21377726",
+    "year": "2011",
+    "authors": [
+      "Mukhatyar VJ",
+      "Salmer\u00f3n-S\u00e1nchez M",
+      "Rudra S",
+      "Mukhopadaya S",
+      "Barker TH",
+      "Garc\u00eda AJ",
+      "Bellamkonda RV"
+    ],
+    "title": "Role of fibronectin in topographical guidance of neurite extension on electrospun fibers.",
+    "journal": "Biomaterials",
+    "volume": "32",
+    "pages": "3958-68",
+    "doi": "10.1016/j.biomaterials.2011.02.015",
+    "abstract": "Bridging of long peripheral nerve gaps remains a significant clinical challenge. Electrospun nanofibers have been used to direct and enhance neurite extension in vitro and in vivo. While it is well established that oriented fibers influence neurite outgrowth and Schwann cell migration, the mechanisms by which they influence these cells are still unclear. In this study, thin films consisting of aligned poly-acrylonitrile methylacrylate (PAN-MA) fibers or solvent casted smooth, PAN-MA films were fabricated to investigate the potential role of differential protein adsorption on topography-dependent neural cell responses. Aligned nanofiber films promoted enhanced adsorption of fibronectin compared to smooth films. Studies employing function-blocking antibodies against cell adhesion motifs suggest that fibronectin plays an important role in modulating Schwann cell migration and neurite outgrowth from dorsal root ganglion (DRG) cultures. Atomic Force Microscopy demonstrated that aligned PAN-MA fibers influenced fibronectin distribution, and promoted aligned fibronectin network formation compared to smooth PAN-MA films. In the presence of topographical cues, Schwann cell-generated fibronectin matrix was also organized in a topographically sensitive manner. Together these results suggest that fibronectin adsorption mediated the ability of topographical cues to influence Schwann cell migration and neurite outgrowth. These insights are significant to the development of rational approac"
+  },
+  {
+    "pmid": "24356852",
+    "year": "2014",
+    "authors": [
+      "Mukhatyar V",
+      "Pai B",
+      "Clements I",
+      "Srinivasan A",
+      "Huber R",
+      "Mehta A",
+      "Mukhopadaya S",
+      "Rudra S",
+      "Patel G",
+      "Karumbaiah L",
+      "Bellamkonda R"
+    ],
+    "title": "Molecular sequelae of topographically guided peripheral nerve repair.",
+    "journal": "Ann Biomed Eng",
+    "volume": "42",
+    "pages": "1436-55",
+    "doi": "10.1007/s10439-013-0960-x",
+    "abstract": "Peripheral nerve injuries cause severe disability with decreased nerve function often followed by neuropathic pain that impacts the quality of life. Even though use of autografts is the current gold standard, nerve conduits fabricated from electrospun nanofibers have shown promise to successfully bridge critical length nerve gaps. However, in depth analysis of the role of topographical cues in the context of spatio-temporal progression of the regenerative sequence has not been elucidated. Here, we explored the influence of topographical cues (aligned, random, and smooth films) on the regenerative sequence and potential to successfully support nerve regeneration in critical size gaps. A number of key findings emerged at the cellular, cytokine and molecular levels from the study. Higher quantities of IL-1\u03b1 and TNF-\u03b1 were detected in aligned fiber based scaffolds. Differential gene expression of BDNF, NGFR, ErbB2, and ErbB3 were observed suggesting a role for these genes in influencing Schwann cell migration, myelination, etc. that impact the regeneration in various topographies. Fibrin matrix stabilization and arrest of nerve-innervated muscle atrophy was also evident. Taken together, our data shed light on the cascade of events that favor regeneration in aligned topography and should stimulate research to further refine the strategy of nerve regeneration using topographical cues."
+  },
+  {
+    "pmid": "22979988",
+    "year": "2012",
+    "authors": [
+      "Mokarram N",
+      "Merchant A",
+      "Mukhatyar V",
+      "Patel G",
+      "Bellamkonda RV"
+    ],
+    "title": "Effect of modulating macrophage phenotype on peripheral nerve repair.",
+    "journal": "Biomaterials",
+    "volume": "33",
+    "pages": "8793-801",
+    "doi": "10.1016/j.biomaterials.2012.08.050",
+    "abstract": "Peripheral nerve repair across long gaps remains clinically challenging despite progress made with autograft transplantation. While scaffolds that present trophic factors and extracellular matrix molecules have been designed, matching the performance of autograft-induced repair has been challenging. In this study, we explored the effect of cytokine mediated 'biasing' of macrophage phenotypes on Schwann cell (SC) migration and axonal regeneration in vitro and in vivo. Macrophage phenotype was successfully modulated by local delivery of either Interferon-gamma (IFN-\u03b3) or Interleukin-4 (IL-4) within polymeric nerve guidance channels, polarizing them toward pro-inflammatory (M1) or pro-healing (M2a and M2c) phenotypes, respectively. The initial polarization of macrophages to M2a and M2c phenotype results in enhanced SC infiltration and substantially faster axonal growth in a critically-sized rat sciatic nerve gap model (15 mm). The ratio of pro-healing to pro-inflammatory population of macrophages (CD206+/CCR7+), defined as regenerative bias, demonstrates a linear relationship with the number of axons at the distal end of the nerve scaffolds. The present results clearly suggest that rather than the extent of macrophage presence, their specific phenotype at the site of injury regulates the regenerative outcomes."
+  },
+  {
+    "pmid": "21480281",
+    "year": "2011",
+    "authors": [
+      "Kolachala VL",
+      "Berg EE",
+      "Shams S",
+      "Mukhatyar V",
+      "Sueblinvong V",
+      "Bellamkonda RV",
+      "Johns MM"
+    ],
+    "title": "The use of lipid microtubes as a novel slow-release delivery system for laryngeal injection.",
+    "journal": "Laryngoscope",
+    "volume": "121",
+    "pages": "1237-43",
+    "doi": "10.1002/lary.21796",
+    "abstract": "The potential utility of direct injection of bioactive substances in the treatment of vocal fold tissue fibrosis is limited by rapid clearance from the injection site. The objective of this study is to evaluate the potential of a lipid-based microtube delivery system to preserve the biological activity of injected substances and prolong their duration of pharmacological effects in the larynx. Prospective in vitro and case-control in vivo murine study Lipid-based microtubes were loaded with Texas red-dextran (MT-TR) and hepatocyte growth factor (MT-HGF). In vitro and in vivo (using a murine vocal fold injection model) release of MT-TR and MT-HGF were determined to assess duration of microtube-mediated delivery. The biologic effects of MT-HGF on fibroblasts were assessed after treatment in the presence of transforming growth factor (TGF)-\u03b2. In vitro release kinetics demonstrated slow release of MT-TR and MT-HGF, correlating with in vivo results demonstrating persistence of MT-HGF at 4 weeks postinjection. Bioefficacy was maintained, as MT-HGF was shown to inhibit TGF-\u03b2-mediated induction of procollagen mRNA levels in vitro 24 hours after treatment in fibroblast cells. Sustained release of HGF from microtubes at 6 days exacerbated the effects of TGF-\u03b2 and increased levels of procollagen mRNA. Microtubes have significant potential utility as an efficacious means of sustained-release delivery of bioactive agents to the larynx. Atthough the role of HGF as an antifibrotic agent is q"
+  },
+  {
+    "pmid": "21277505",
+    "year": "2011",
+    "authors": [
+      "Steed MB",
+      "Mukhatyar V",
+      "Valmikinathan C",
+      "Bellamkonda RV"
+    ],
+    "title": "Advances in bioengineered conduits for peripheral nerve regeneration.",
+    "journal": "Atlas Oral Maxillofac Surg Clin North Am",
+    "volume": "19",
+    "pages": "119-30",
+    "doi": "10.1016/j.cxom.2010.11.007",
+    "abstract": "Although resorbable NGCs have been developed for peripheral nerve grafting, there has been little published on their use as a material for trigeminal nerve repair. Advances in engineered guidance channels and modifications to the single-lumen conduit with growth-permissive substrates, ECM proteins, neurotrophic factors, and supportive Schwann or stem cells, and anisotropic placement of these within the NGC may translate from animal models to clinical human use in the future. A great deal of research is still needed to optimize the presently available NGCs, and their use in peripheral trigeminal nerve repair and regeneration remains yet to be explored. Bioengineered NGCs and additives remain promising alternatives to autogenous nerve grafting in the future. They can incorporate all of the developing strategies for peripheral nerve regeneration that develop in concert with the ever-increasing understanding of regenerative mechanisms. The use of nanomaterials also may resolve the numerous problems associated with traditional conduit limitations by better mimicking the properties of natural tissues. Since cells directly interact with nanostructured ECM proteins, the biomimetic features of anisotropic-designed nanomaterials coupled with luminal additive ECMs, neurotrophic factors, and Schwann cells may provide for great progress in peripheral nerve regeneration."
+  },
+  {
+    "pmid": "23033438",
+    "year": "2013",
+    "authors": [
+      "Clements IP",
+      "Mukhatyar VJ",
+      "Srinivasan A",
+      "Bentley JT",
+      "Andreasen DS",
+      "Bellamkonda RV"
+    ],
+    "title": "Regenerative scaffold electrodes for peripheral nerve interfacing.",
+    "journal": "IEEE Trans Neural Syst Rehabil Eng",
+    "volume": "21",
+    "pages": "554-66",
+    "doi": "10.1109/TNSRE.2012.2217352",
+    "abstract": "Advances in neural interfacing technology are required to enable natural, thought-driven control of a prosthetic limb. Here, we describe a regenerative electrode design in which a polymer-based thin-film electrode array is integrated within a thin-film sheet of aligned nanofibers, such that axons regenerating from a transected peripheral nerve are topographically guided across the electrode recording sites. Cultures of dorsal root ganglia were used to explore design parameters leading to cellular migration and neurite extension across the nanofiber/electrode array boundary. Regenerative scaffold electrodes (RSEs) were subsequently fabricated and implanted across rat tibial nerve gaps to evaluate device recording capabilities and influence on nerve regeneration. In 20 of these animals, regeneration was compared between a conventional nerve gap model and an amputation model. Characteristic shaping of regenerated nerve morphology around the embedded electrode array was observed in both groups, and regenerated axon profile counts were similar at the eight week end point. Implanted RSEs recorded evoked neural activity in all of these cases, and also in separate implantations lasting up to five months. These results demonstrate that nanofiber-based topographic cues within a regenerative electrode can influence nerve regeneration, to the potential benefit of a peripheral nerve interface suitable for limb amputees."
+  },
+  {
+    "pmid": "24531400",
+    "year": "2014",
+    "authors": [
+      "Jain A",
+      "Betancur M",
+      "Patel GD",
+      "Valmikinathan CM",
+      "Mukhatyar VJ",
+      "Vakharia A",
+      "Pai SB",
+      "Brahma B",
+      "MacDonald TJ",
+      "Bellamkonda RV"
+    ],
+    "title": "Guiding intracortical brain tumour cells to an extracortical cytotoxic hydrogel using aligned polymeric nanofibres.",
+    "journal": "Nat Mater",
+    "volume": "13",
+    "pages": "308-16",
+    "doi": "10.1038/nmat3878",
+    "abstract": "Glioblastoma multiforme is an aggressive, invasive brain tumour with a poor survival rate. Available treatments are ineffective and some tumours remain inoperable because of their size or location. The tumours are known to invade and migrate along white matter tracts and blood vessels. Here, we exploit this characteristic of glioblastoma multiforme by engineering aligned polycaprolactone (PCL)-based nanofibres for tumour cells to invade and, hence, guide cells away from the primary tumour site to an extracortical location. This extracortial sink is a cyclopamine drug-conjugated, collagen-based hydrogel. When aligned PCL-nanofibre films in a PCL/polyurethane carrier conduit were inserted in the vicinity of an intracortical human U87MG glioblastoma xenograft, a significant number of human glioblastoma cells migrated along the aligned nanofibre films and underwent apoptosis in the extracortical hydrogel. Tumour volume in the brain was significantly lower following insertion of aligned nanofibre implants compared with the application of smooth fibres or no implants."
+  },
+  {
+    "pmid": "25522974",
+    "year": "2015",
+    "authors": [
+      "Srinivasan A",
+      "Tahilramani M",
+      "Bentley JT",
+      "Gore RK",
+      "Millard DC",
+      "Mukhatyar VJ",
+      "Joseph A",
+      "Haque AS",
+      "Stanley GB",
+      "English AW",
+      "Bellamkonda RV"
+    ],
+    "title": "Microchannel-based regenerative scaffold for chronic peripheral nerve interfacing in amputees.",
+    "journal": "Biomaterials",
+    "volume": "41",
+    "pages": "151-65",
+    "doi": "10.1016/j.biomaterials.2014.11.035",
+    "abstract": "Neurally controlled prosthetics that cosmetically and functionally mimic amputated limbs remain a clinical need because state of the art neural prosthetics only provide a fraction of a natural limb's functionality. Here, we report on the fabrication and capability of polydimethylsiloxane (PDMS) and epoxy-based SU-8 photoresist microchannel scaffolds to serve as viable constructs for peripheral nerve interfacing through in vitro and in vivo studies in a sciatic nerve amputee model where the nerve lacks distal reinnervation targets. These studies showed microchannels with 100 \u03bcm \u00d7 100 \u03bcm cross-sectional areas support and direct the regeneration/migration of axons, Schwann cells, and fibroblasts through the microchannels with space available for future maturation of the axons. Investigation of the nerve in the distal segment, past the scaffold, showed a high degree of organization, adoption of the microchannel architecture forming 'microchannel fascicles', reformation of endoneurial tubes and axon myelination, and a lack of aberrant and unorganized growth that might be characteristic of neuroma formation. Separate chronic terminal in vivo electrophysiology studies utilizing the microchannel scaffolds with permanently integrated microwire electrodes were conducted to evaluate interfacing capabilities. In all devices a variety of spontaneous, sensory evoked and electrically evoked single and multi-unit action potentials were recorded after five months of implantation. Together, th"
+  },
+  {
+    "pmid": "20869108",
+    "year": "2010",
+    "authors": [
+      "Parrinello S",
+      "Napoli I",
+      "Ribeiro S",
+      "Wingfield Digby P",
+      "Fedorova M",
+      "Parkinson DB",
+      "Doddrell RD",
+      "Nakayama M",
+      "Adams RH",
+      "Lloyd AC"
+    ],
+    "title": "EphB signaling directs peripheral nerve regeneration through Sox2-dependent Schwann cell sorting.",
+    "journal": "Cell",
+    "volume": "143",
+    "pages": "145-55",
+    "doi": "10.1016/j.cell.2010.08.039",
+    "abstract": "The peripheral nervous system has astonishing regenerative capabilities in that cut nerves are able to reconnect and re-establish their function. Schwann cells are important players in this process, during which they dedifferentiate to a progenitor/stem cell and promote axonal regrowth. Here, we report that fibroblasts also play a key role. Upon nerve cut, ephrin-B/EphB2 signaling between fibroblasts and Schwann cells results in cell sorting, followed by directional collective cell migration of Schwann cells out of the nerve stumps to guide regrowing axons across the wound. Mechanistically, we find that cell-sorting downstream of EphB2 is mediated by the stemness factor Sox2 through N-cadherin relocalization to Schwann cell-cell contacts. In vivo, loss of EphB2 signaling impaired organized migration of Schwann cells, resulting in misdirected axonal regrowth. Our results identify a link between Ephs and Sox proteins, providing a mechanism by which progenitor cells can translate environmental cues to orchestrate the formation of new tissue."
+  },
+  {
+    "pmid": "22920255",
+    "year": "2012",
+    "authors": [
+      "Arthur-Farraj PJ",
+      "Latouche M",
+      "Wilton DK",
+      "Quintes S",
+      "Chabrol E",
+      "Banerjee A",
+      "Woodhoo A",
+      "Jenkins B",
+      "Rahman M",
+      "Turmaine M",
+      "Wicher GK",
+      "Mitter R",
+      "Greensmith L",
+      "Behrens A",
+      "Raivich G",
+      "Mirsky R",
+      "Jessen KR"
+    ],
+    "title": "c-Jun reprograms Schwann cells of injured nerves to generate a repair cell essential for regeneration.",
+    "journal": "Neuron",
+    "volume": "75",
+    "pages": "633-47",
+    "doi": "10.1016/j.neuron.2012.06.021",
+    "abstract": "The radical response of peripheral nerves to injury (Wallerian degeneration) is the cornerstone of nerve repair. We show that activation of the transcription factor c-Jun in Schwann cells is a global regulator of Wallerian degeneration. c-Jun governs major aspects of the injury response, determines the expression of trophic factors, adhesion molecules, the formation of regeneration tracks and myelin clearance and controls the distinctive regenerative potential of peripheral nerves. A key function of c-Jun is the activation of a repair program in Schwann cells and the creation of a cell specialized to support regeneration. We show that absence of c-Jun results in the formation of a dysfunctional repair cell, striking failure of functional recovery, and neuronal death. We conclude that a single glial transcription factor is essential for restoration of damaged nerves, acting to control the transdifferentiation of myelin and Remak Schwann cells to dedicated repair cells in damaged tissue."
+  },
+  {
+    "pmid": "26864683",
+    "year": "2016",
+    "authors": [
+      "Jessen KR",
+      "Mirsky R"
+    ],
+    "title": "The repair Schwann cell and its function in regenerating nerves.",
+    "journal": "J Physiol",
+    "volume": "594",
+    "pages": "3521-31",
+    "doi": "10.1113/JP270874",
+    "abstract": "Nerve injury triggers the conversion of myelin and non-myelin (Remak) Schwann cells to a cell phenotype specialized to promote repair. Distal to damage, these repair Schwann cells provide the necessary signals and spatial cues for the survival of injured neurons, axonal regeneration and target reinnervation. The conversion to repair Schwann cells involves de-differentiation together with alternative differentiation, or activation, a combination that is typical of cell type conversions often referred to as (direct or lineage) reprogramming. Thus, injury-induced Schwann cell reprogramming involves down-regulation of myelin genes combined with activation of a set of repair-supportive features, including up-regulation of trophic factors, elevation of cytokines as part of the innate immune response, myelin clearance by activation of myelin autophagy in Schwann cells and macrophage recruitment, and the formation of regeneration tracks, Bungner's bands, for directing axons to their targets. This repair programme is controlled transcriptionally by mechanisms involving the transcription factor c-Jun, which is rapidly up-regulated in Schwann cells after injury. In the absence of c-Jun, damage results in the formation of a dysfunctional repair cell, neuronal death and failure of functional recovery. c-Jun, although not required for Schwann cell development, is therefore central to the reprogramming of myelin and non-myelin (Remak) Schwann cells to repair cells after injury. In future, t"
+  },
+  {
+    "pmid": "35221918",
+    "year": "2021",
+    "authors": [
+      "Jessen KR",
+      "Mirsky R"
+    ],
+    "title": "The Role of c-Jun and Autocrine Signaling Loops in the Control of Repair Schwann Cells and Regeneration.",
+    "journal": "Front Cell Neurosci",
+    "volume": "15",
+    "pages": "820216",
+    "doi": "10.3389/fncel.2021.820216",
+    "abstract": "After nerve injury, both Schwann cells and neurons switch to pro-regenerative states. For Schwann cells, this involves reprogramming of myelin and Remak cells to repair Schwann cells that provide the signals and mechanisms needed for the survival of injured neurons, myelin clearance, axonal regeneration and target reinnervation. Because functional repair cells are essential for regeneration, it is unfortunate that their phenotype is not robust. Repair cell activation falters as animals get older and the repair phenotype fades during chronic denervation. These malfunctions are important reasons for the poor outcomes after nerve damage in humans. This review will discuss injury-induced Schwann cell reprogramming and the concept of the repair Schwann cell, and consider the molecular control of these cells with emphasis on c-Jun. This transcription factor is required for the generation of functional repair cells, and failure of c-Jun expression is implicated in repair cell failures in older animals and during chronic denervation. Elevating c-Jun expression in repair cells promotes regeneration, showing in principle that targeting repair cells is an effective way of improving nerve repair. In this context, we will outline the emerging evidence that repair cells are sustained by autocrine signaling loops, attractive targets for interventions aimed at promoting regeneration."
+  },
+  {
+    "pmid": "26279190",
+    "year": "2015",
+    "authors": [
+      "Cattin AL",
+      "Burden JJ",
+      "Van Emmenis L",
+      "Mackenzie FE",
+      "Hoving JJ",
+      "Garcia Calavia N",
+      "Guo Y",
+      "McLaughlin M",
+      "Rosenberg LH",
+      "Quereda V",
+      "Jamecna D",
+      "Napoli I",
+      "Parrinello S",
+      "Enver T",
+      "Ruhrberg C",
+      "Lloyd AC"
+    ],
+    "title": "Macrophage-Induced Blood Vessels Guide Schwann Cell-Mediated Regeneration of Peripheral Nerves.",
+    "journal": "Cell",
+    "volume": "162",
+    "pages": "1127-39",
+    "doi": "10.1016/j.cell.2015.07.021",
+    "abstract": "The peripheral nervous system has remarkable regenerative capacities in that it can repair a fully cut nerve. This requires Schwann cells to migrate collectively to guide regrowing axons across a 'bridge' of new tissue, which forms to reconnect a severed nerve. Here we show that blood vessels direct the migrating cords of Schwann cells. This multicellular process is initiated by hypoxia, selectively sensed by macrophages within the bridge, which via VEGF-A secretion induce a polarized vasculature that relieves the hypoxia. Schwann cells then\u00a0use the blood vessels as \"tracks\" to cross the bridge taking regrowing axons with them. Importantly, disrupting the organization of the newly formed blood\u00a0vessels in\u00a0vivo, either by inhibiting the angiogenic signal or by re-orienting them, compromises Schwann cell directionality resulting in defective nerve repair. This study provides important insights into how the choreography of multiple cell-types is required for the regeneration of an adult tissue."
+  },
+  {
+    "pmid": "34507952",
+    "year": "2021",
+    "authors": [
+      "Follis RM",
+      "Tep C",
+      "Genaro-Mattos TC",
+      "Kim ML",
+      "Ryu JC",
+      "Morrison VE",
+      "Chan JR",
+      "Porter N",
+      "Carter BD",
+      "Yoon SO"
+    ],
+    "title": "Metabolic Control of Sensory Neuron Survival by the p75 Neurotrophin Receptor in Schwann Cells.",
+    "journal": "J Neurosci",
+    "volume": "41",
+    "pages": "8710-8724",
+    "doi": "10.1523/JNEUROSCI.3243-20.2021",
+    "abstract": "We report that the neurotrophin receptor p75 contributes to sensory neuron survival through the regulation of cholesterol metabolism in Schwann cells. Selective deletion of p75 in mouse Schwann cells of either sex resulted in a 30% loss of dorsal root ganglia (DRG) neurons and diminished thermal sensitivity. P75 regulates Schwann cell cholesterol biosynthesis in response to BDNF, forming a co-receptor complex with ErbB2 and activating ErbB2-mediated stimulation of sterol regulatory element binding protein 2 (SREBP2), a master regulator of cholesterol synthesis. Schwann cells lacking p75 exhibited decreased activation of SREBP2 and a reduction in 7-dehydrocholesterol (7-DHC) reductase (DHCR7) expression, resulting in accumulation of the neurotoxic intermediate, 7-dehyrocholesterol in the sciatic nerve. Restoration of DHCR7 in p75 null Schwann cells in mice significantly attenuated DRG neuron loss. Together, these results reveal a mechanism by which the disruption of lipid metabolism in glial cells negatively influences sensory neuron survival, which has implications for a wide range of peripheral neuropathies.SIGNIFICANCE STATEMENT Although expressed in Schwann cells, the role of p75 in myelination has remained unresolved in part because of its dual expression in sensory neurons that Schwann cells myelinate. When p75 was deleted selectively among Schwann cells, myelination was minimally affected, while sensory neuron survival was reduced by 30%. The phenotype is mainly due to "
+  },
+  {
+    "pmid": "22128191",
+    "year": "2012",
+    "authors": [
+      "Tep C",
+      "Kim ML",
+      "Opincariu LI",
+      "Limpert AS",
+      "Chan JR",
+      "Appel B",
+      "Carter BD",
+      "Yoon SO"
+    ],
+    "title": "Brain-derived neurotrophic factor (BDNF) induces polarized signaling of small GTPase (Rac1) protein at the onset of Schwann cell myelination through partitioning-defective 3 (Par3) protein.",
+    "journal": "J Biol Chem",
+    "volume": "287",
+    "pages": "1600-8",
+    "doi": "10.1074/jbc.M111.312736",
+    "abstract": "Brain-derived neurotrophic factor (BDNF) was shown to play a role in Schwann cell myelination by recruiting Par3 to the axon-glial interface, but the underlying mechanism has remained unclear. Here we report that Par3 regulates Rac1 activation by BDNF but not by NRG1-Type III in Schwann cells, although both ligands activate Rac1 in vivo. During development, active Rac1 signaling is localized to the axon-glial interface in Schwann cells by a Par3-dependent polarization mechanism. Knockdown of p75 and Par3 individually inhibits Rac1 activation, whereas constitutive activation of Rac1 disturbs the polarized activation of Rac1 in vivo. Polarized Rac1 activation is necessary for myelination as Par3 knockdown attenuates myelination in mouse sciatic nerves as well as in zebrafish. Specifically, Par3 knockdown in zebrafish disrupts proper alignment between the axon and Schwann cells without perturbing Schwann cell migration, suggesting that localized Rac1 activation at the axon-glial interface helps identify the initial wrapping sites. We therefore conclude that polarization of Rac1 activation is critical for myelination."
+  },
+  {
+    "pmid": "9418958",
+    "year": "1997",
+    "authors": [
+      "Topilko P",
+      "Levi G",
+      "Merlo G",
+      "Mantero S",
+      "Desmarquet C",
+      "Mancardi G",
+      "Charnay P"
+    ],
+    "title": "Differential regulation of the zinc finger genes Krox-20 and Krox-24 (Egr-1) suggests antagonistic roles in Schwann cells.",
+    "journal": "J Neurosci Res",
+    "volume": "50",
+    "pages": "702-12",
+    "doi": "10.1002/(SICI)1097-4547(19971201)50:5<702::AID-JNR7>3.0.CO;2-L",
+    "abstract": "Krox-20 and Krox-24 (Egr-1) encode closely related zinc finger transcription factors, which interact with the same DNA target sequences. Krox-20 is required for myelination in the peripheral nervous system. Using lacZ knock-in mutant mouse lines as well as immunohistochemical analyses, we have studied the expression of Krox-20 and Krox-24 in the Schwann cell lineage during normal development and following nerve lesion in the mouse and in human neuropathies. During embryogenesis, the two genes are expressed in a successive and mutually exclusive manner, Krox-24 being restricted to Schwann cell precursors and Krox-20 to mature Schwann cells. At birth, Krox-24 is reactivated and the two genes are coexpressed. In the adult, Krox-20 is expressed in myelinating cells, while Krox-24 is restricted to nonmyelinating cells. Following nerve lesion, Krox-24 is strongly induced in Schwann cells, reinforcing the link between its expression and the nonmyelinating and/or proliferative state, whereas Krox-20 is downregulated. These data are consistent with Krox-20 and Krox-24 playing antagonistic roles during the development of the Schwann cell lineage. In particular, their balance of expression might participate in the choice between myelinating and nonmyelinating pathways."
+  },
+  {
+    "pmid": "7935840",
+    "year": "1994",
+    "authors": [
+      "Topilko P",
+      "Schneider-Maunoury S",
+      "Levi G",
+      "Baron-Van Evercooren A",
+      "Chennoufi AB",
+      "Seitanidou T",
+      "Babinet C",
+      "Charnay P"
+    ],
+    "title": "Krox-20 controls myelination in the peripheral nervous system.",
+    "journal": "Nature",
+    "volume": "371",
+    "pages": "796-9",
+    "doi": "10.1038/371796a0",
+    "abstract": "The molecular mechanisms controlling the process of myelination by Schwann cells remain elusive, despite recent progress in the identification and characterization of genes encoding myelin components (reviewed in ref. 1). We have created a null allele in the mouse Krox-20 gene, which encodes a zinc-finger transcription factor, by in-frame insertion of the Escherichia coli lacZ gene, and have shown that hindbrain segmentation is affected in Krox-20-/- embryos. We demonstrate here that Krox-20 is also activated in Schwann cells before the onset of myelination and that its disruption blocks Schwann cells at an early stage in their differentiation, thus preventing myelination in the peripheral nervous system. In Krox-20-/- mice, Schwann cells wrap their cytoplasmic processes only one and a half turns around the axon, and although they express the early myelin marker, myelin-associated glycoprotein, late myelin gene products are absent, including those for protein zero and myelin basic protein. Therefore Krox-20 is likely to control a set of genes required for completion of myelination in the peripheral nervous system."
+  },
+  {
+    "pmid": "19446873",
+    "year": "2009",
+    "authors": [
+      "Clements IP",
+      "Kim YT",
+      "English AW",
+      "Lu X",
+      "Chung A",
+      "Bellamkonda RV"
+    ],
+    "title": "Thin-film enhanced nerve guidance channels for peripheral nerve repair.",
+    "journal": "Biomaterials",
+    "volume": "30",
+    "pages": "3834-46",
+    "doi": "10.1016/j.biomaterials.2009.04.022",
+    "abstract": "It has been demonstrated that nerve guidance channels containing stacked thin-films of aligned poly(acrylonitrile-co-methylacrylate) fibers support peripheral nerve regeneration across critical sized nerve gaps, without the aid of exogenous cells or proteins. Here, we explore the ability of tubular channels minimally supplemented with aligned nanofiber-based thin-films to promote endogenous nerve repair. We describe a technique for fabricating guidance channels in which individual thin-films are fixed into place within the lumen of a polysulfone tube. Because each thin-film is <10 microm thick, this technique allows fine control over the positioning of aligned scaffolding substrate. We evaluated nerve regeneration through a 1-film guidance channel--containing a single continuous thin-film of aligned fibers--in comparison to a 3-film channel that provided two additional thin-film tracks. Thirty rats were implanted with one of the two channel types, and regeneration across a 14 mm tibial nerve gap was evaluated after 6 weeks and 13 weeks, using a range of morphological and functional measures. Both the 1-film and the 3-film channels supported regeneration across the nerve gap resulting in functional muscular reinnervation. Each channel type characteristically influenced the morphology of the regeneration cable. Interestingly, the 1-film channels supported enhanced regeneration compared to the 3-film channels in terms of regenerated axon profile counts and measures of nerve cond"
+  },
+  {
+    "pmid": "18448163",
+    "year": "2008",
+    "authors": [
+      "Kim YT",
+      "Haftel VK",
+      "Kumar S",
+      "Bellamkonda RV"
+    ],
+    "title": "The role of aligned polymer fiber-based constructs in the bridging of long peripheral nerve gaps.",
+    "journal": "Biomaterials",
+    "volume": "29",
+    "pages": "3117-27",
+    "doi": "10.1016/j.biomaterials.2008.03.042",
+    "abstract": "Peripheral nerve regeneration across long nerve gaps is clinically challenging. Autografts, the standard of therapy, are limited by availability and other complications. Here, using rigorous anatomical and functional measures, we report that aligned polymer fiber-based constructs present topographical cues that facilitate the regeneration of peripheral nerves across long nerve gaps. Significantly, aligned but not randomly oriented fibers elicit regeneration, establishing that topographical cues can influence endogenous nerve repair mechanisms in the absence of exogenous growth promoting proteins. Axons regenerated across a 17 mm nerve gap, reinnervated muscles, and reformed neuromuscular junctions. Electrophysiological and behavioral analyses revealed that aligned but not randomly oriented constructs facilitated both sensory and motor nerve regeneration, significantly improved functional outcomes. Additionally, a quantitative comparison of DRG outgrowth in vitro and nerve regeneration in vivo on aligned and randomly oriented fiber films clearly demonstrated the significant role of sub-micron scale topographical cues in stimulating endogenous nerve repair mechanisms."
+  },
+  {
+    "pmid": "33212795",
+    "year": "2020",
+    "authors": [
+      "Gordon T"
+    ],
+    "title": "Peripheral Nerve Regeneration and Muscle Reinnervation.",
+    "journal": "Int J Mol Sci",
+    "volume": "21",
+    "pages": "",
+    "doi": "10.3390/ijms21228652",
+    "abstract": "Injured peripheral nerves but not central nerves have the capacity to regenerate and reinnervate their target organs. After the two most severe peripheral nerve injuries of six types, crush and transection injuries, nerve fibers distal to the injury site undergo Wallerian degeneration. The denervated Schwann cells (SCs) proliferate, elongate and line the endoneurial tubes to guide and support regenerating axons. The axons emerge from the stump of the viable nerve attached to the neuronal soma. The SCs downregulate myelin-associated genes and concurrently, upregulate growth-associated genes that include neurotrophic factors as do the injured neurons. However, the gene expression is transient and progressively fails to support axon regeneration within the SC-containing endoneurial tubes. Moreover, despite some preference of regenerating motor and sensory axons to \"find\" their appropriate pathways, the axons fail to enter their original endoneurial tubes and to reinnervate original target organs, obstacles to functional recovery that confront nerve surgeons. Several surgical manipulations in clinical use, including nerve and tendon transfers, the potential for brief low-frequency electrical stimulation proximal to nerve repair, and local FK506 application to accelerate axon outgrowth, are encouraging as is the continuing research to elucidate the molecular basis of nerve regeneration."
+  },
+  {
+    "pmid": "26359343",
+    "year": "2016",
+    "authors": [
+      "Willand MP",
+      "Nguyen MA",
+      "Borschel GH",
+      "Gordon T"
+    ],
+    "title": "Electrical Stimulation to Promote Peripheral Nerve Regeneration.",
+    "journal": "Neurorehabil Neural Repair",
+    "volume": "30",
+    "pages": "490-6",
+    "doi": "10.1177/1545968315604399",
+    "abstract": "Peripheral nerve injury afflicts individuals from all walks of life. Despite the peripheral nervous system's intrinsic ability to regenerate, many patients experience incomplete functional recovery. Surgical repair aims to expedite this recovery process in the most thorough manner possible. However, full recovery is still rarely seen especially when nerve injury is compounded with polytrauma where surgical repair is delayed. Pharmaceutical strategies supplementary to nerve microsurgery have been investigated but surgery remains the only viable option. Brief low-frequency electrical stimulation of the proximal nerve stump after primary repair has been widely investigated. This article aims to review the currently known biological basis for the regenerative effects of acute brief low-frequency electrical stimulation on axonal regeneration and outline the recent clinical applications of the electrical stimulation protocol to demonstrate the significant translational potential of this modality for repairing peripheral nerve injuries. The review concludes with a discussion of emerging new advancements in this exciting area of research. The current literature indicates the imminent clinical applicability of acute brief low-frequency electrical stimulation after surgical repair to effectively promote axonal regeneration as the stimulation has yielded promising evidence to maximize functional recovery in diverse types of peripheral nerve injuries."
+  },
+  {
+    "pmid": "9187084",
+    "year": "1997",
+    "authors": [
+      "Milner R",
+      "Wilby M",
+      "Nishimura S",
+      "Boylen K",
+      "Edwards G",
+      "Fawcett J",
+      "Streuli C",
+      "Pytela R",
+      "ffrench-Constant C"
+    ],
+    "title": "Division of labor of Schwann cell integrins during migration on peripheral nerve extracellular matrix ligands.",
+    "journal": "Dev Biol",
+    "volume": "185",
+    "pages": "215-28",
+    "doi": "10.1006/dbio.1997.8547",
+    "abstract": "Myelination of the peripheral nervous system (PNS) requires the migration of Schwann cells during both development and regeneration. We have characterized the expression pattern of Schwann cell integrins and analyzed their role in migration on different ECM substrates known to be present within the PNS. We found that Schwann cells in cell culture express four beta1 integrins, alpha1 beta1, alpha2 beta1, alpha6 beta1, and another unidentified beta1 integrin, as well as two alpha v integrins, alpha v beta3 and alpha v beta8. Using the Varani migration assay, we found that laminin-1, laminin-2 (merosin), and fibronectin increased Schwann cell migration, while vitronectin and collagen did not increase migration compared to an uncoated plastic substrate. Schwann cell migration on laminin-1 and laminin-2 (merosin) was blocked by antibodies against beta1 integrins, but not affected by RGD peptides or antibodies against beta3 integrins. In contrast, migration on fibronectin was unaffected by antibodies against beta1 and beta3 integrins but was blocked by RGD peptides. This in vitro study shows that there is a division of labor of Schwann cell integrins in the regulation of migration on peripheral nerve ECM components; beta1 integrins mediate migration on laminin-1 and laminin-2 (merosin), while alpha v integrins mediate migration on fibronectin. Taken together, these results suggest that multiple interactions between Schwann cell integrins and ECM within the PNS will contribute to Sc"
+  },
+  {
+    "pmid": "9457703",
+    "year": "1997",
+    "authors": [
+      "Gold BG"
+    ],
+    "title": "FK506 and the role of immunophilins in nerve regeneration.",
+    "journal": "Mol Neurobiol",
+    "volume": "15",
+    "pages": "285-306",
+    "doi": "10.1007/BF02740664",
+    "abstract": "FK506 is a new FDA-approved immunosuppressant used for prevention of allograft rejection in, for example, liver and kidney transplantations. FK506 is inactive by itself and requires binding to an FK506 binding protein-12 (FKBP-12), or immunophilin, for activation. In this regard, FK506 is analogous to cyclosporin A, which must bind to its immunophilin (cyclophilin A) to display activity. This FK506-FKBP complex inhibits the activity of the serine/threonine protein phosphatase 2B (calcineurin), the basis for the immunosuppressant action of FK506. The discovery that immunophilins are also present in the nervous system introduces a new level of complexity in the regulation of neuronal function. Two important calcineurin targets in brain are the growth-associated protein GAP-43 and nitric oxide (NO) synthase (NOS). This review focuses on studies showing that systemic administration of FK506 dose-dependently speeds nerve regeneration and functional recovery in rats following a sciatic-nerve crush injury. The effect appears to result from an increased rate of axonal regeneration. The nerve regenerative property of this class of agents is separate from their immunosuppressant action because FK506-related compounds that bind to FKBP-12 but do not inhibit calcineurin are also able to increase nerve regeneration. Thus, FK506's ability to increase nerve regeneration arises via a calcineurin-independent mechanism (i.e., one not involving an increase in GAP-43 phosphorylation). Possible m"
+  },
+  {
+    "pmid": "10461545",
+    "year": "1999",
+    "authors": [
+      "Gold BG"
+    ],
+    "title": "FK506 and the role of the immunophilin FKBP-52 in nerve regeneration.",
+    "journal": "Drug Metab Rev",
+    "volume": "31",
+    "pages": "649-63",
+    "doi": "10.1081/dmr-100101940",
+    "abstract": "In summary, FKBP-12 does not mediate the neurite outgrowth-promoting properties of neuroimmunophilin ligands (e.g., FK506). Instead, the neurotrophic properties of neuroimmunophilin ligands (FK506) and steroid hormones are mediated by disruption of steroid-receptor complexes. It remains unclear which component mediates neurite outgrowth, although the most likely candidates are FKBP-52, hsp-90, and p23 [42]. Regardless of the underlying mechanism involved, the FKBP-52 antibody data reveal that it should be possible to design, based on the structure of FK506, non-FKBP-12-binding (nonimmunosuppressant) compounds selective for FKBP-52 and test these new libraries for their ability to augment nerve regeneration. It may also be possible to exploit the structure of geldanamycin to develop a new class of hsp-90-binding compounds for use in nerve regeneration."
+  },
+  {
+    "pmid": "25896324",
+    "year": "2015",
+    "authors": [
+      "Najm FJ",
+      "Madhavan M",
+      "Zaremba A",
+      "Shick E",
+      "Karl RT",
+      "Factor DC",
+      "Miller TE",
+      "Nevin ZS",
+      "Kantor C",
+      "Sargent A",
+      "Quick KL",
+      "Schlatzer DM",
+      "Tang H",
+      "Papoian R",
+      "Brimacombe KR",
+      "Shen M",
+      "Boxer MB",
+      "Jadhav A",
+      "Robinson AP",
+      "Podojil JR",
+      "Miller SD",
+      "Miller RH",
+      "Tesar PJ"
+    ],
+    "title": "Drug-based modulation of endogenous stem cells promotes functional remyelination in vivo.",
+    "journal": "Nature",
+    "volume": "522",
+    "pages": "216-20",
+    "doi": "10.1038/nature14335",
+    "abstract": "Multiple sclerosis involves an aberrant autoimmune response and progressive failure of remyelination in the central nervous system. Prevention of neural degeneration and subsequent disability requires remyelination through the generation of new oligodendrocytes, but current treatments exclusively target the immune system. Oligodendrocyte progenitor cells are stem cells in the central nervous system and the principal source of myelinating oligodendrocytes. These cells are abundant in demyelinated regions of patients with multiple sclerosis, yet fail to differentiate, thereby representing a cellular target for pharmacological intervention. To discover therapeutic compounds for enhancing myelination from endogenous oligodendrocyte progenitor cells, we screened a library of bioactive small molecules on mouse pluripotent epiblast stem-cell-derived oligodendrocyte progenitor cells. Here we show seven drugs function at nanomolar doses selectively to enhance the generation of mature oligodendrocytes from progenitor cells in vitro. Two drugs, miconazole and clobetasol, are effective in promoting precocious myelination in organotypic cerebellar slice cultures, and in vivo in early postnatal mouse pups. Systemic delivery of each of the two drugs significantly increases the number of new oligodendrocytes and enhances remyelination in a lysolecithin-induced mouse model of focal demyelination. Administering each of the two drugs at the peak of disease in an experimental autoimmune encephal"
+  },
+  {
+    "pmid": "38289861",
+    "year": "2024",
+    "authors": [
+      "Cheng YJ",
+      "Wang F",
+      "Feng J",
+      "Yu B",
+      "Wang B",
+      "Gao Q",
+      "Wang TY",
+      "Hu B",
+      "Gao X",
+      "Chen JF",
+      "Chen YJ",
+      "Lv SQ",
+      "Feng H",
+      "Xiao L",
+      "Mei F"
+    ],
+    "title": "Prolonged myelin deficits contribute to neuron loss and functional impairments after ischaemic stroke.",
+    "journal": "Brain",
+    "volume": "147",
+    "pages": "1294-1311",
+    "doi": "10.1093/brain/awae029",
+    "abstract": "Ischaemic stroke causes neuron loss and long-term functional deficits. Unfortunately, effective approaches to preserving neurons and promoting functional recovery remain unavailable. Oligodendrocytes, the myelinating cells in the CNS, are susceptible to oxygen and nutrition deprivation and undergo degeneration after ischaemic stroke. Technically, new oligodendrocytes and myelin can be generated by the differentiation of oligodendrocyte precursor cells (OPCs). However, myelin dynamics and their functional significance after ischaemic stroke remain poorly understood. Here, we report numerous denuded axons accompanied by decreased neuron density in sections from ischaemic stroke lesions in human brain, suggesting that neuron loss correlates with myelin deficits in these lesions. To investigate the longitudinal changes in myelin dynamics after stroke, we labelled and traced pre-existing and newly-formed myelin, respectively, using cell-specific genetic approaches. Our results indicated massive oligodendrocyte death and myelin loss 2\u2005weeks after stroke in the transient middle cerebral artery occlusion (tMCAO) mouse model. In contrast, myelin regeneration remained insufficient 4 and 8\u2005weeks post-stroke. Notably, neuronal loss and functional impairments worsened in aged brains, and new myelin generation was diminished. To analyse the causal relationship between remyelination and neuron survival, we manipulated myelinogenesis by conditional deletion of Olig2 (a positive regulator) or"
+  },
+  {
+    "pmid": "31421704",
+    "year": "2019",
+    "authors": [
+      "Wang F",
+      "Mei F"
+    ],
+    "title": "Kappa opioid receptor and oligodendrocyte remyelination.",
+    "journal": "Vitam Horm",
+    "volume": "111",
+    "pages": "281-297",
+    "doi": "10.1016/bs.vh.2019.05.004",
+    "abstract": "Adult oligodendrocyte precursor cells (OPCs) maintain the abilities to differentiate and myelinate denuded axons in demyelinating diseases, such as Multiple Sclerosis (MS), albert often inefficiently. Remyelination therapies seek to enhance endogenous remyelination and represent a promising approach to achieve functional and cellular architectural recovery against neuronal deficits. Recent findings indicate that the kappa opioid receptor (KOR), a G-protein coupled receptor (GPCR), plays an important role in regulating oligodendrocyte differentiation and myelination. In this chapter, we reviewed (1) current knowledge of the functional importance of remyelination in demyelination diseases; (2) the opioids that can alter oligodendroglial proliferation and differentiation; (3) the endogenous KOR signaling in regulating oligodendrocyte myelination."
+  },
+  {
+    "pmid": "30592632",
+    "year": "2019",
+    "authors": [
+      "Schira J",
+      "Heinen A",
+      "Poschmann G",
+      "Ziegler B",
+      "Hartung HP",
+      "St\u00fchler K",
+      "K\u00fcry P"
+    ],
+    "title": "Secretome analysis of nerve repair mediating Schwann cells reveals Smad-dependent trophism.",
+    "journal": "FASEB J",
+    "volume": "33",
+    "pages": "4703-4715",
+    "doi": "10.1096/fj.201801799R",
+    "abstract": "Schwann cells promote nerve regeneration by adaptation of a regenerative phenotype referred to as repair mediating Schwann cell. Down-regulation of myelin proteins, myelin clearance, formation of Bungner's bands, and secretion of trophic factors characterize this cell type. We have previously shown that the sphingosine-1-phosphate receptor agonist Fingolimod/FTY720P promotes the generation of this particular Schwann cell phenotype by activation of dedifferentiation markers and concomitant release of trophic factors resulting in enhanced neurite growth of dorsal root ganglion neurons. Despite its biomedical relevance, a detailed characterization of the corresponding Schwann cell secretome is lacking, and the impact of FTY720P on enhancing neurite growth is not defined. Here, we applied a label-free quantitative mass spectrometry approach to characterize the secretomes derived from primary neonatal and adult rat Schwann cells in response to FTY720P. We identified a large proportion of secreted proteins with a high overlap between the neonatal and adult Schwann cells, which can be associated with biologic processes such as development, axon growth, and regeneration. Moreover, FTY720P-treated Schwann cells release proteins downstream of Smad signaling known to support neurite growth. Our results therefore uncover a network of trophic factors involved in glial-mediated repair of the peripheral nervous system.-Schira, J., Heinen, A., Poschmann, G., Ziegler, B., Hartung, H.-P., St\u00fch"
+  },
+  {
+    "pmid": "36142246",
+    "year": "2022",
+    "authors": [
+      "Schira-Heinen J",
+      "Wang L",
+      "Akg\u00fcn S",
+      "Blum S",
+      "Ziegler B",
+      "Heinen A",
+      "Hartung HP",
+      "K\u00fcry P"
+    ],
+    "title": "Modulation of Specific Sphingosine-1-Phosphate Receptors Augments a Repair Mediating Schwann Cell Phenotype.",
+    "journal": "Int J Mol Sci",
+    "volume": "23",
+    "pages": "",
+    "doi": "10.3390/ijms231810311",
+    "abstract": "Transdifferentiation of Schwann cells is essential for functional peripheral nerve regeneration after injury. By activating a repair program, Schwann cells promote functional axonal regeneration and remyelination. However, chronic denervation, aging, metabolic diseases, or chronic inflammatory processes reduce the transdifferentiation capacity and thus diminish peripheral nerve repair. It was recently described that the sphingosine-1-phosphate receptor (S1PR) agonist Fingolimod enhances the Schwann cell repair phenotype by activation of dedifferentiation markers and concomitant release of trophic factors resulting in enhanced neurite growth. Since Fingolimod targets four out of five S1PRs (S1P1, S1P3-5) possibly leading to non-specific adverse effects, identification of the main receptor(s) responsible for the observed phenotypic changes is mandatory for future specific treatment approaches. Our experiments revealed that S1P3 dominates and that along with S1P1 acts as the responsible receptor for Schwann cell transdifferentiation as revealed by the combinatory application of specific agonists and antagonists. Targeting both receptors reduced the expression of myelin-associated genes, increased PDGF-BB representing enhanced trophic factor expression likely to result from c-Jun induction. Furthermore, we demonstrated that S1P4 and S1P5 play only a minor role in the adaptation of the repair phenotype. In conclusion, modulation of S1P1 and S1P3 could be effective to enhance the S"
+  },
+  {
+    "pmid": "16930283",
+    "year": "2006",
+    "authors": [
+      "Hiraga A",
+      "Kuwabara S",
+      "Doya H",
+      "Kanai K",
+      "Fujitani M",
+      "Taniguchi J",
+      "Arai K",
+      "Mori M",
+      "Hattori T",
+      "Yamashita T"
+    ],
+    "title": "Rho-kinase inhibition enhances axonal regeneration after peripheral nerve injury.",
+    "journal": "J Peripher Nerv Syst",
+    "volume": "11",
+    "pages": "217-24",
+    "doi": "10.1111/j.1529-8027.2006.00091.x",
+    "abstract": "In injured adult neurons, the process of axonal regrowth and reestablishment of the neuronal function have to be activated. We assessed in this study whether RhoA, a key regulator of neurite elongation, is activated after injury to the peripheral nervous system. RhoA is activated in motoneurons but not in Schwann cells after mouse sciatic nerve injury. To examine whether the activation of RhoA and its effector, Rho-kinase, retards axon regeneration of injured motoneurons, we employed a Rho-kinase inhibitor, fasudil. Amplitudes of distally evoked compound muscle action potentials are increased significantly faster after axonal injury in mice treated with fasudil compared with controls. Histological analysis shows that fasudil treatment increases the number of regenerating axons with large diameter, suggesting that axon maturation is facilitated by Rho-kinase inhibition. In addition, fasudil does not suppress the myelination of regenerating axons. These findings suggest that RhoA/Rho-kinase may be a practical molecular target to enhance axonal regeneration in human peripheral neuropathies."
+  },
+  {
+    "pmid": "31395745",
+    "year": "2019",
+    "authors": [
+      "Norman TM",
+      "Horlbeck MA",
+      "Replogle JM",
+      "Ge AY",
+      "Xu A",
+      "Jost M",
+      "Gilbert LA",
+      "Weissman JS"
+    ],
+    "title": "Exploring genetic interaction manifolds constructed from rich single-cell phenotypes.",
+    "journal": "Science",
+    "volume": "365",
+    "pages": "786-793",
+    "doi": "10.1126/science.aax4438",
+    "abstract": "How cellular and organismal complexity emerges from combinatorial expression of genes is a central question in biology. High-content phenotyping approaches such as Perturb-seq (single-cell RNA-sequencing pooled CRISPR screens) present an opportunity for exploring such genetic interactions (GIs) at scale. Here, we present an analytical framework for interpreting high-dimensional landscapes of cell states (manifolds) constructed from transcriptional phenotypes. We applied this approach to Perturb-seq profiling of strong GIs mined from a growth-based, gain-of-function GI map. Exploration of this manifold enabled ordering of regulatory pathways, principled classification of GIs (e.g., identifying suppressors), and mechanistic elucidation of synergistic interactions, including an unexpected synergy between CBL and CNN1 driving erythroid differentiation. Finally, we applied recommender system machine learning to predict interactions, facilitating exploration of vastly larger GI manifolds."
+  },
+  {
+    "pmid": "35688146",
+    "year": "2022",
+    "authors": [
+      "Replogle JM",
+      "Saunders RA",
+      "Pogson AN",
+      "Hussmann JA",
+      "Lenail A",
+      "Guna A",
+      "Mascibroda L",
+      "Wagner EJ",
+      "Adelman K",
+      "Lithwick-Yanai G",
+      "Iremadze N",
+      "Oberstrass F",
+      "Lipson D",
+      "Bonnar JL",
+      "Jost M",
+      "Norman TM",
+      "Weissman JS"
+    ],
+    "title": "Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq.",
+    "journal": "Cell",
+    "volume": "185",
+    "pages": "2559-2575.e28",
+    "doi": "10.1016/j.cell.2022.05.013",
+    "abstract": "A central goal of genetics is to define the relationships between genotypes and phenotypes. High-content phenotypic screens such as Perturb-seq (CRISPR-based screens with single-cell RNA-sequencing readouts) enable massively parallel functional genomic mapping but, to date, have been used at limited scales. Here, we perform genome-scale Perturb-seq targeting all expressed genes with CRISPR interference (CRISPRi) across >2.5 million human cells. We use transcriptional phenotypes to predict the function of poorly characterized genes, uncovering new regulators of ribosome biogenesis (including CCDC86, ZNF236, and SPATA5L1), transcription (C7orf26), and mitochondrial respiration (TMEM242). In addition to assigning gene function, single-cell transcriptional phenotypes allow for in-depth dissection of complex cellular phenomena-from RNA processing to differentiation. We leverage this ability to systematically identify genetic drivers and consequences of aneuploidy and to discover an unanticipated layer of stress-specific regulation of the mitochondrial genome. Our information-rich genotype-phenotype map reveals a multidimensional portrait of gene and cellular function."
+  },
+  {
+    "pmid": "40259084",
+    "year": "2025",
+    "authors": [
+      "Nadig A",
+      "Replogle JM",
+      "Pogson AN",
+      "Murthy M",
+      "McCarroll SA",
+      "Weissman JS",
+      "Robinson EB",
+      "O'Connor LJ"
+    ],
+    "title": "Transcriptome-wide analysis of differential expression in perturbation atlases.",
+    "journal": "Nat Genet",
+    "volume": "57",
+    "pages": "1228-1237",
+    "doi": "10.1038/s41588-025-02169-3",
+    "abstract": "Single-cell CRISPR screens such as Perturb-seq enable transcriptomic profiling of genetic perturbations at scale. However, the data produced by these screens are noisy, and many effects may go undetected. Here we introduce transcriptome-wide analysis of differential expression (TRADE)-a statistical model for the distribution of true differential expression effects that accounts for estimation error appropriately. TRADE estimates the 'transcriptome-wide impact', which quantifies the total effect of a perturbation across the transcriptome. Analyzing several large Perturb-seq datasets, we show that many transcriptional effects remain undetected in standard analyses but emerge in aggregate using TRADE. A typical gene perturbation affects an estimated 45 genes, whereas a typical essential gene affects over 500. We find moderate consistency of perturbation effects across cell types, identify perturbations where transcriptional responses vary qualitatively across dosage levels and clarify the relationship between genetic and transcriptomic correlations across neuropsychiatric disorders."
+  },
+  {
+    "pmid": "7410198",
+    "year": "1980",
+    "authors": [
+      "Carlsen F",
+      "Behse F"
+    ],
+    "title": "Three dimensional analysis of Schwann cells associated with unmyelinated nerve fibres in human sural nerve.",
+    "journal": "J Anat",
+    "volume": "130",
+    "pages": "545-57",
+    "doi": "",
+    "abstract": "In a cross section the profile of one or several unmyelinated axons is embraced by profiles of one or several Schwann cells, all surrounded by a basal lamina. Reconstructions demonstrate that this complex structure is the result of overlap and regrouping of contiguous Schwann cells and only to a lesser extent to branching of Schwann cells. More than half the 36 Schwann cells reconstructed did not branch within the 200 micrometer analysed, and one fourth had two branches. Notwithstanding the regrouping of Schwann cells and axons at different levels of the nerve, the number of Schwann cell subunits in a single cross section is a suitable gauge for the number of Schwann cells. The single nucleus is situated midway between the ends of the Schwann cell. The length of the Schwann cells ranges from 220 to somewhat more than 400 micrometer; the thickness is 0x2-0x5 and in the region 2-5 micrometer. Collagen pockets are outpouchings of the Schwann cell which rarely extend over more than 6 micrometer along the Schwann cell; they are spaced at average intervals of 20 micrometer. Outpounchings devoid of collagen pockets have a similar length but occur more rarely. Abnormally dense cytoplasm, when present, is seen throughout the entire length of the Schwann cell."
+  }
+]
