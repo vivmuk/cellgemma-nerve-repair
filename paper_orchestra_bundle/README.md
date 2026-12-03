@@ -37,7 +37,7 @@ pdflatex main.tex
 To re-render this study into any target conference/journal template using [PaperOrchestra](https://github.com/google-research/paper-orchestra):
 ```bash
 python paper_writing_cli.py \
-  --raw_materials_dir "C:/Users/vivga/OneDrive/AI/AI Projects/CellGemma/paper_orchestra_bundle/raw_materials/" \
+  --raw_materials_dir ./paper_orchestra_bundle/raw_materials/ \
   --latex_template_dir /path/to/your_target_template/ \
   --output_dir ./paper_orchestra_output/ \
   --use_plotting false

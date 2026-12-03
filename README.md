@@ -7,7 +7,7 @@
 Complete code, pre-registered study design, 900 stochastic virtual single-cell perturbation outputs, hardened statistical & Enrichr pathway pipelines, publication figures, independent multi-model peer-review logs, and compiled manuscript for:
 
 > **Evaluating the Migration–Myelination Trade-Off Hypothesis and Zero-Shot Calibration Boundaries in Peripheral Nerve Repair with CellGemma**  
-> Vivek J. Mukhatyar (2026)  
+> Vivek J. Mukhatyar (2026) · [ORCID: 0009-0009-2597-0656](https://orcid.org/0009-0009-2597-0656)  
 > 📄 **Compiled Manuscript PDF:** [`paper_orchestra_bundle/manuscript/main.pdf`](paper_orchestra_bundle/manuscript/main.pdf)  
 > 🔍 **Independent Reviewer & Replication Playbook:** [`REVIEWER_GUIDE.md`](REVIEWER_GUIDE.md)
 
